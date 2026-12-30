@@ -12,12 +12,12 @@ main{padding:26px 30px 60px;min-width:0}h2.t{font-size:27px;line-height:1.25;mar
 .key{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px}.key i{display:inline-block;width:18px;height:14px;border-radius:3px;border:1.5px solid;margin-right:6px;vertical-align:-2px}
 a:focus-visible,button:focus-visible,input:focus-visible,.fc:focus-visible{outline:3px solid #ffc943;outline-offset:1px}.fc{cursor:pointer}.lk{fill:none;stroke:#8aa5a3;stroke-width:1;opacity:.28}.lk.o{stroke:#00796b;stroke-width:2.6;opacity:1}.lk.i{stroke:#d9642c;stroke-width:2.6;opacity:1}.dim{opacity:.25}
 @media(max-width:800px){body{display:block}nav{position:static;height:auto;max-height:45vh}main{padding:18px 14px}}
-.st{table-layout:auto}.st td:first-child{min-width:44px}.sbs{min-width:640px}.sbs td:nth-child(2){min-width:130px}.sbs td:nth-child(4){min-width:120px}.er td:first-child,.ho td:first-child{width:38%}.er,.ho{min-width:480px}.nt{color:var(--mut);margin-top:3px}.jump button{padding:4px 11px}.two{margin-top:10px}.jr{list-style:none;margin:10px 0 0;padding:0;max-width:820px;background:#fff;border:1px solid var(--line);border-radius:8px}.jr li{display:grid;grid-template-columns:minmax(200px,5fr) 7fr;gap:4px 18px;padding:9px 13px;border-bottom:1px solid var(--line)}.jr li:last-child{border:0}.jr a{color:#00605e;text-decoration:none}.jr a:hover{text-decoration:underline}.jr span{font-size:14px;color:var(--mut)}@media(max-width:800px){.jr li{grid-template-columns:1fr}button,select{min-height:40px}nav a{padding:9px 18px}.sbs,.er,.ho{min-width:0}.sbs thead,.er thead,.ho thead{display:none}.sbs tr,.er tr,.ho tr{display:block;padding:9px 12px;border-bottom:1px solid var(--line)}.sbs td,.er td,.ho td{display:block;border:0;padding:1px 0;width:auto!important}.sbs td.n{display:inline;font-weight:700}.sbs td.n::after{content:'. '}.sbs td:nth-child(2){display:inline;font-weight:700}.sbs td:nth-child(3){margin-top:3px}.er td:first-child,.ho td:first-child{font-weight:600}.sbs td:nth-child(4)::before{content:'Next: ';color:var(--mut)}}
+.gt{display:inline-block;padding:4px 11px;border-radius:6px;background:#dff3e3;margin:8px 0 0}.gt.lt{background:#ffecbd}.pg{min-width:var(--mw)}.pg td{vertical-align:top;padding-left:9px;padding-right:9px}.fl{font-weight:400;font-size:13px;margin-top:3px;max-width:120px}.mut a{color:#00605e}.pg td b{display:inline}.pg .fl a{white-space:nowrap}.wf td:first-child{width:30%}.wf td:nth-child(3){width:24%}.st{table-layout:auto}.st td:first-child{min-width:44px}.sbs{min-width:640px}.sbs td:nth-child(2){min-width:130px}.sbs td:nth-child(4){min-width:120px}.er td:first-child,.ho td:first-child{width:38%}.er,.ho{min-width:480px}.nt{color:var(--mut);margin-top:3px}.jump button{padding:4px 11px}.two{margin-top:10px}.jr{list-style:none;margin:10px 0 0;padding:0;max-width:820px;background:#fff;border:1px solid var(--line);border-radius:8px}.jr li{display:grid;grid-template-columns:minmax(200px,5fr) 7fr;gap:4px 18px;padding:9px 13px;border-bottom:1px solid var(--line)}.jr li:last-child{border:0}.jr a{color:#00605e;text-decoration:none}.jr a:hover{text-decoration:underline}.jr span{font-size:14px;color:var(--mut)}@media(max-width:800px){.jr li{grid-template-columns:1fr}button,select{min-height:40px}nav a{padding:9px 18px}.sbs,.er,.ho,.pg,.wf{min-width:0}.pg thead,.wf thead{display:none}.pg tr,.wf tr{display:block;padding:11px 12px;border-bottom:1px solid var(--line)}.pg td,.wf td{display:block;border:0;padding:2px 0;width:auto!important}.pg td:first-child,.wf td:first-child{font-weight:700}.pg td[data-h]::before{content:attr(data-h) ': ';font-weight:600;color:var(--mut)}.sbs thead,.er thead,.ho thead{display:none}.sbs tr,.er tr,.ho tr{display:block;padding:9px 12px;border-bottom:1px solid var(--line)}.sbs td,.er td,.ho td{display:block;border:0;padding:1px 0;width:auto!important}.sbs td.n{display:inline;font-weight:700}.sbs td.n::after{content:'. '}.sbs td:nth-child(2){display:inline;font-weight:700}.sbs td:nth-child(3){margin-top:3px}.er td:first-child,.ho td:first-child{font-weight:600}.sbs td:nth-child(4)::before{content:'Next: ';color:var(--mut)}}
 @media print{.jump{display:none}.wrap{overflow:visible}}
 @media print{nav,.bar{display:none}body{display:block}.view{max-height:none}}
 </style></head><body><nav aria-label="Flows"><h1>DijiAccess platform flows</h1><input id="q" type="search" placeholder="Find a flow" aria-label="Find a flow"><div id="nv"></div></nav><main id="m"></main>
-<script type="text/plain" id="dsl">#A|Customer acquisition and onboarding
-@A0|Website enquiry becomes a lead|Y|FGM-56|LEAD-BR-01 to 06; TEN-CX-10
+<script type="text/plain" id="dsl">#L|Sales: lead to customer
+@L1|Website enquiry becomes a lead|Y|FGM-56|LEAD-BR-01 to 06; TEN-CX-10
 T:A visitor looks at DijiAccess plans on the website|One lead exists with an owner, or the visitor knows how else to make contact
 a WV Compare plans on the website
 b WV Open Contact Us; chosen plan is carried over
@@ -30,19 +30,22 @@ h SY Block or challenge; create no lead |
 i SY Lead saved? -> j:Yes,k:No
 k SY Say it failed; show another way to contact us |
 j SY Confirm on screen; set status New
-l SY Matches an existing lead or tenant? -> m:Yes,n:No
-m SA Link, merge or keep separate -> n
+l SY Matches an existing lead, customer or tenant? -> m:Yes,n:No
+m SR What is the match? -> m1:Same enquiry,m2:Existing customer,n:Different practice
+m1 SR Link or merge into the open lead -> n
+m2 SR ~Pass to the account owner -> m3
+m3 SR >B3 Customer wants more
 n SY Alert the team; assign a named owner
 o SY ~Owner accepted in time? -> p:Yes,q:No
-q SA ~Reassign; keep it on the unowned list -> o
-p SA >A1 Contact and qualify
+q SR ~Reassign; keep it on the unowned list -> o
+p SR >L3 Contact and follow up
 R:The form creates a lead only. It never creates an account, tenant or subscription (ONB-RC-01).;The form tells visitors not to enter patient information (LEAD-BR-03).;Records are never merged automatically (LEAD-BR-05).
 N:DijiAccess team on every new lead; owner on assignment; visitor on screen
 D:Lead, source, preferred plan, privacy notice version, contact permission
 W:Contact Us form;Form received;Form failed;Lead inbox
 I:A published plan list from B1;Approved privacy notice and contact wording;A named team that receives new leads
-V:Name, work email, phone, practice name and number of locations: required set still open;Email and phone checked for format before sending;Message field shows "Do not enter patient information";Preferred plan filled in only if the visitor picked one (LEAD-BR-02)
-X:Visitor types patient information => Restrict the lead, tell the privacy lead, remove the text by the approved procedure (LEAD-BR-11);Same person sends the form twice => Flag as a possible duplicate, a person decides (LEAD-BR-05);Alert email fails => Lead still shows on the unowned list (LEAD-BR-06);Page loses connection => Keep typed answers and allow another try
+V:Name, work email, phone, practice name, state and number of locations: required set still open;Email and phone checked for format before sending;Message field shows "Do not enter patient information";Preferred plan filled in only if the visitor picked one (LEAD-BR-02)
+X:Visitor types patient information => Restrict the lead, tell the privacy lead, remove the text by the approved procedure (LEAD-BR-11);Same person sends the form twice => Flag as a possible duplicate, a person decides (LEAD-BR-05);A patient uses the form to reach a clinic => Close as not a lead, tell them to contact their clinic, keep no health details;A vendor or job seeker writes => Close with the reason "Not a customer enquiry";Alert email fails => Lead still shows on the unowned list (LEAD-BR-06);Enquiry arrives at night or on a holiday => The response clock follows working hours, the screen says when the team is back
 C:Nothing → New
 +b If a plan was chosen, show its name on the form and let the visitor remove it.
 +e Check on leaving each field and again on sending. Show every problem at once, next to its field.
@@ -50,49 +53,279 @@ C:Nothing → New
 +l Compare email, phone, practice name and web domain. Show why it looks like a match.
 +n Alert carries practice name, plan and time only. Open the lead to see the rest.
 
-@A1|Manage a lead and convert it|Y|FGM-57|LEAD-BR-05 to 12; TEN-CX-10
-T:A lead has an owner|The lead becomes one draft tenant, starts a trial, or is closed with a reason
-a SA Open lead; review plan, needs and history
-b SA Contact the practice; log call or email
-c CU Reached? -> d:Yes,e:No
-e SA Set follow-up date; try again
-e2 SA ~Attempts used up? -> z:Yes,b:No
-d SA Set Contacted; confirm needs, locations, eCW use
-f SA Fits supported customers? -> g:Yes,z:No
-g SA Set Qualified; discuss plan from the catalogue
-h CU Wants a different plan or terms? -> i:Yes,j:No
-i SA Add the revised offer to the same lead -> h
-j CU Decision? -> k:Accepts,l:Trial first,m:Not now,z:Declines
-m SA Set a follow-up date and owner -> b
-l SA Trial approved? -> n:Yes,o:No
-o SA Record why; no tenant is created -> j
-n SA >A9 Start a trial
-k SY Already converted or duplicate tenant? -> p:Yes,q:No
-p SA Stop; open the linked tenant |
-q SA Convert once; details carry over
-r SA >A2 Complete the draft tenant
-z SA Close with reason; may be reopened |
-R:Statuses are New, Contacted, Qualified, Offer Discussed, Converted and Closed (LEAD-BR-07).;Conversion creates no user account, takes no payment and allows no patient data (LEAD-BR-09).;Tenant users never see leads (LEAD-BR-11).;Plans and prices come from the approved catalogue (LEAD-BR-08).
-N:Owner on follow-up dates; Super Admin on trial requests and conversion
-D:Lead, activity log, offer versions, closure reason, link to tenant
-W:Lead pipeline;Lead detail;Offer history;Convert to tenant;Close lead
-I:Lead with contact details and permission to be contacted;Approved plan catalogue (B1);Named owner
-V:Next action and its date: required while the lead is open;Closure reason from a list, plus a note;Offer: plan version, seats, practices, special terms, valid until;Convert needs legal entity name, region and accepted offer
-X:Contact asks not to be contacted => Close, record the refusal, stop follow-ups;Owner leaves the company => Reassign all open leads in one action;Two people convert at the same moment => First one wins, second sees the linked tenant (LEAD-BR-09);Closed lead writes again => Reopen with a reason, keep the old history (LEAD-BR-07)
-C:New → Contacted → Qualified → Offer Discussed → Converted;Any open status → Closed;Closed → reopened with a reason
-+b Log channel, time, result and next step. A call counts as contact only if someone answered.
-+d Confirm number of practices, staff, call volume, current phone system and eCW use.
-+i Each revised offer is a new version on the same lead. Older versions stay visible.
-+q Copies contact, entity, locations, plan and offer. Nothing is switched on.
-+z Example reasons: outside supported customers, price, timing, no reply, duplicate.
+@L2|Add a lead by hand, referral, event or list|Y|FGM-56|LEAD-BR-02, 05, 11
+T:Someone shows interest outside the website form|One clean lead exists with its true source and an owner
+a SR ~How did it arrive? -> b:Call or email,c:Referral,d:Event or list
+b SR ~Enter contact, practice and what was said -> g
+c SR ~Record who referred them and any promise made -> g
+d SR ~Load the list in the approved format
+e SY ~Rows complete and allowed to be contacted? -> g:Yes,f:No
+f SR ~Fix or drop the rows; keep a rejected list -> e
+g SY ~Matches a lead, customer or tenant? -> h:Yes,i:No
+h SR ~Link, merge or keep separate -> i
+i SY ~Set status New, source and date received
+j SY ~Asked not to be contacted before? -> k:Yes,l:No
+k SR ~Do not contact; close with that reason |
+l SR ~Assign an owner by region, size or referral
+m SR >L3 Contact and follow up
+R:The source never changes after creation, so reports stay honest (suggested).;A bought list is not permission to contact (suggested).
+N:Owner on assignment; person who referred them, when the outcome is known
+D:Lead, source, referrer, import file, rejected rows, contact permission
+W:Add a lead;Import leads;Import result;Possible duplicates
+I:Name and one way to reach the person;Source and date;Proof of permission to contact, where the law asks for it
+V:Practice name and one of email or phone are required;Source from a fixed list: website, phone, email, referral, event, list, partner;Import shows a preview before anything is saved;No patient information in notes
+X:Two staff add the same practice on one day => The second sees the first lead and joins it;Referrer is an existing customer => Tell their account owner as well;One group sends three clinics separately => Keep one lead for the group and list the clinics on it;Import stops half way => Save nothing, or save all accepted rows, never an unknown number;Caller wants a price at once => Give only published prices, book a call for the rest
+C:Nothing → New;New → Closed when contact is not allowed
++c Record any introduction, discount or fee promised, so it can be approved with the proposal.
++l If nobody matches the rule, the lead goes to the unowned list, not to a random person.
 
+@L3|Contact and follow up a lead|Y|FGM-57|LEAD-BR-06 to 08, 12; TEN-CX-10
+T:A lead has an owner|The lead was reached and is ready to be qualified, is resting with a date, or is closed
+a SR Open the lead; read plan, needs and history
+b SR Contact the practice; log call or email
+c LD Reached? -> d:Yes,e:No
+e SR ~Attempts used up? -> f:Yes,g:No
+g SR Set the next date; change channel or time -> b
+f SR ~Send a last message; close as no reply -> z
+d SR Set Contacted; ask who decides and by when
+h LD ~Right person to talk to? -> i:Yes,j:No
+j SR ~Add the right contact; keep the first one -> b
+i LD Interested now? -> k:Yes,l:Later,m:No
+l SR ~Rest the lead with a return date and reason
+l2 SY ~Return date reached: remind the owner -> b
+k SR >L4 Qualify the lead
+m SR Close with a reason
+z SY Lead is Closed; history and reason stay
+z2 SY ~Contacts us again? -> z3:Yes,z4:No
+z3 SR Reopen with a reason -> a
+z4 SY >F3 Remove when the retention time ends
+R:Each open lead always has an owner, a next step and a date (LEAD-BR-06, 08).;A call counts as contact only if someone answered (suggested).;A refusal to be contacted is final until the person writes again (suggested).
+N:Owner before each follow-up date; sales lead when a date is missed
+D:Activity log, next step, contact people, closure reason, contact refusal
+W:Lead inbox;Lead detail;Log a contact;Rest a lead;Close a lead
+I:Lead with contact details and permission to be contacted;Named owner
+V:Next step and date are required while the lead is open;Result of each contact from a list: answered, voicemail, no answer, wrong number, email opened, email bounced;Closure reason from a list, plus a note;Second contact needs name, role and one way to reach them
+X:Wrong number or bounced email => Look up the practice's public number, mark the bad detail, do not count it as an attempt;Contact leaves the practice => Ask for the replacement, keep the history on the practice;Contact asks not to be called => Close, record the refusal, stop every follow-up;They are tied to another vendor's contract => Rest the lead until about 90 days before that contract ends;Two people from one practice write separately => One lead with two contacts;Owner is on leave => Follow-ups move to the named stand-in
+C:New → Contacted;New or Contacted → Resting → Contacted;Any open status → Closed;Closed → reopened with a reason
++d Four questions: what hurts today, who decides, when they want to start, which phone and EHR system they use.
++g Suggested rhythm: day 1, 2, 4, 7 and 14, switching between phone and email.
++m Reasons: price, timing, chose another product, outside supported customers, no reply, duplicate, asked not to be contacted.
+
+@L4|Qualify a lead and open an opportunity|Y|FGM-57|LEAD-BR-07, 08
+T:A reached lead is interested|The lead becomes one sales opportunity, or is rested or closed
+a SR Confirm practices, staff, call volume and services
+b SR Confirm eCW use, phone system and numbers to keep
+c SR ~Practice type and size supported? -> d:Yes,x:No
+d SR ~State or region allowed? -> e:Yes,x:No
+e SR ~Budget, decision maker and start date known? -> f:Yes,g:No
+g SR ~Set what is missing and when to ask -> h
+h SR ~Worth waiting for? -> a:Yes,x:No
+f SR ~Set Qualified; open one opportunity
+i SY ~Open opportunity for this practice already? -> j:Yes,k:No
+j SR ~Join the open one; keep one owner -> n
+k SY ~Create account, contacts and opportunity; link the lead
+l SR ~Set expected value, close date and next step
+m SY ~Lead is Converted; opportunity is in Discovery -> n,n2
+n2 SM >L10 Watch stage and dates
+n SR >L5 Discovery and demo
+x SR ~Can it be served later? -> y:Yes,z:No
+y SR >L3 Rest with a date
+z SR >L9 Close and record why
+R:Lead means interest. Opportunity means a confirmed need, a decision maker and a date. Customer means a signed contract.;A lead becomes an opportunity once. The lead stays readable and linked.;Sales opportunities are not the scheduling Opportunities in the patient modules (PX-24).
+N:Sales lead when an opportunity opens; owner on conversion
+D:Qualification answers, account, contacts and their roles, opportunity, link to lead
+W:Qualify a lead;Account;New opportunity
+I:Lead in status Contacted;Answers from the first conversation;List of supported regions and practice types
+V:Number of practices, staff and expected calls per month;EHR name and version: eClinicalWorks or another;Each contact has a role: decision maker, signatory, user, IT, billing;Expected value comes from the plan catalogue, not from a typed guess;Expected close date is in the future
+X:Practice uses another EHR => Mark as not supported now, or sell only services that do not need the EHR if approved;A group wants one clinic first => One opportunity for the pilot clinic, note the other clinics as later growth;Buyer is a management company for several clinics => Ask Legal who the contracting party is before a proposal;Contact cannot decide => Keep qualifying, ask for a joint call with the decision maker;Practice is not open yet => Rest until the opening date, or qualify with that date
+C:Contacted → Qualified → Converted;Nothing → opportunity in Discovery
++a Use the same fields the set-up needs later, so nobody asks the customer twice.
++b Ask who the phone carrier is and when that contract ends. It often sets the start date.
++k The account is the practice or group. It stays when people or opportunities change.
+
+@L5|Discovery, demo and security questions|Y|FGM-57|LEAD-BR-08, 10; TEN-ON-04
+T:An opportunity is open|The buyer has seen enough to receive a proposal, starts a trial, or stops
+a SR ~Hold a discovery call; write needs and success measures
+b SR ~Confidential papers to be shared? -> c:Yes,d:No
+c LP ~Send the NDA; wait until signed
+c2 LD ~NDA signed? -> d:Yes,c3:No
+c3 SR ~Share public material only -> d
+d SR ~Book the demo with decision maker and users
+e LD ~Attended? -> f:Yes,g:No
+g SR ~Offer a new date; count missed meetings
+g2 SR ~Missed too often? -> z:Yes,d:No
+f SR ~Show their own case with fictional patients
+h SR ~Record questions, gaps and objections
+i LD ~Security questionnaire sent? -> j:Yes,k:No
+j LP ~Answer from the approved answer list -> k
+k SR ~A needed feature is missing? -> l:Yes,m:No
+l SR ~Say so in writing; offer what exists today
+l2 LD ~Still a fit? -> m:Yes,z:No
+m LD Asks for a trial? -> n:Yes,o:No
+n SR >A9 Request a trial
+o SR >L6 Prepare the proposal
+z SR >L9 Close or pause
+R:Demos use fictional patients only. Never load the buyer's patient list.;Never promise a feature or a date that product has not confirmed in writing (suggested).;An NDA is only needed when confidential papers are shared. It does not replace the BAA.
+N:Owner before each meeting; product when a gap comes up often
+D:Discovery notes, success measures, NDA, meeting log, questions, feature gaps
+W:Opportunity detail;Meeting log;NDA status;Security questions;Feature gaps
+I:Open opportunity with a decision maker;Demo workspace with fictional data;Approved security answers from Legal and Security
+V:Each meeting has date, people, result and next step;NDA names both legal entities and an end date;Success measures can be counted, for example missed calls per day;Each promise made to the buyer is written down
+X:Buyer shares real patient data in a call or file => Stop, delete it by the approved procedure, tell the privacy lead;Buyer sends their own NDA => Legal reviews it before anyone signs;Demo fails on the day => Apologise, use the recorded demo, book again;Decision maker changes => Add the new person, repeat the short version;Buyer asks for a security report that is not available => Say what exists today, never imply a certificate
+C:Discovery → Evaluation;NDA: Not needed, Sent or Signed
++a Success measures are used again in the 30-day review after go-live (A10).
++f Build the demo around their three biggest problems, not around every menu.
++j Questions without an approved answer go to Security. Sales does not guess.
+
+@L6|Prepare, approve and send a proposal|Y|FGM-57|LEAD-BR-08; SUB-BR-02
+T:The buyer's needs are confirmed|An approved proposal is with the decision maker, with an end date
+a SR Choose plan version, add-ons, seats and practices
+b SY Fill prices and limits from the catalogue
+c SR ~Add one-time set-up, transfer and training fees
+d SR ~Set term, start date, billing cycle and payment terms
+e SR ~Discount or special terms? -> f:Yes,g:No
+f CO ~Approved? -> g:Yes,h:No
+h SR ~Change the offer; note the reason -> d
+g SY ~Create numbered proposal with an end date
+i SR ~Attach contract drafts and vendor list
+j SR ~Send to decision maker and billing contact
+k SY ~Delivered? -> l:Yes,m:No
+m SR ~Correct the address; send again -> k
+l SY ~Opened or answered before the end date? -> n:Yes,o:No
+o SR ~Call; extend, change or let it end
+o2 LD ~Still interested? -> d:Yes,p:No
+n SR >L7 Discuss and decide
+p SR >L9 Pause or close
+R:Plans and prices come from the approved catalogue (LEAD-BR-08).;Each change makes a new version. Old versions stay visible on the opportunity.;A proposal is an offer, not a contract. Work starts after signature.;Discounts above the limit need a second person (suggested).
+N:Approver on a discount request; owner when opened and three days before the end
+D:Proposal versions, price snapshot, discount approval, sent and opened times
+W:Proposal editor;Discount approval;Proposal preview;Proposal history
+I:Confirmed needs from L5;Published plan version (B1);Discount limits for each role
+V:Seats and practices cover the confirmed numbers;One-time and recurring amounts shown apart;Tax shown as included, added later or not applicable;Term, renewal rule, billing cycle, payment terms and end date filled in;Overage price or rule shown
+X:Price list changes after sending => The sent version keeps its price until its end date;Wrong price sent => Withdraw it, send a corrected version, tell the buyer in writing;Buyer needs a quote in their own form => Attach it, but the numbered proposal stays the reference;Buyer is a non-profit or public body => Ask for proof for tax and buying rules before contract;Approver is away => The named stand-in approves, sales cannot approve its own discount
+C:Proposal: Draft → In approval → Sent → Accepted, Replaced, Withdrawn or Expired;Opportunity: Evaluation → Proposal
++d Suggested terms: yearly or monthly, invoice due in 30 days, bank transfer or check until Stripe is on.
++i Show the services agreement and BAA drafts now. Legal questions late in the deal cost the most time.
+
+@L7|Negotiate and get a decision|Y|FGM-57|LEAD-BR-08, 09; AGR-BR-08
+T:The buyer has the proposal|The offer is accepted by someone with authority, or the deal is closed or paused
+a LD ~What is the answer? -> b:Accept,c:Change price or plan,d:Change legal terms,e:Need more time,z:No
+c SR >L6 Revise the proposal
+d LP ~Can we accept the change? -> f:Yes,g:Partly,h:No
+f LP ~Record the agreed wording for the contract -> a
+g LP ~Offer other wording -> a
+h LP ~Explain why; keep our wording -> a
+e SR ~Agree a decision date; list what is missing
+e2 SY ~Date passed without an answer? -> e3:Yes,a:No
+e3 SR ~Contact another decision maker
+e4 LD ~Answered? -> a:Yes,z:No
+b SR ~Accepted in writing by an authorised person? -> i:Yes,j:No
+j SR ~Ask for written acceptance -> b
+i SR ~Confirm legal entity, signatories and billing contact
+k SY ~Proposal accepted; opportunity in Contracting
+l SR >L8 Turn it into a customer
+z SR >L9 Record the loss or pause
+R:Only the customer's authorised person can accept (suggested).;Sales never edits legal wording. Legal does (AGR-BR-04).;A change of plan, price or term needs a new proposal version.
+N:Legal on wording requests; approver on price requests; sales lead on large deals
+D:Decision, objections, agreed wording, acceptance evidence, decision date
+W:Negotiation log;Requested wording;Accept an offer
+I:Sent proposal that has not expired;Contract drafts;People: decision maker, signatory, billing, IT
+V:Acceptance shows who, when, how and which version;Legal entity name matches the state register;Signatory differs from the user contact where needed;Requested start date is possible
+X:Buyer accepts by phone only => Send a short written confirmation and ask for a reply;Buyer accepts an expired proposal => Check the price, issue a new version with the same or new terms;Customer insists on its own BAA => Legal reviews it, sales continues with the rest;Buyer wants to start before signing => Allow planning only, no patient data and no live services;Competitor offer appears => Record it, ask for approval before matching a price;Two partners disagree => Ask for one named decision maker
+C:Proposal → Negotiation → Contracting;Negotiation → Lost or On hold
++d Usual topics: liability limit, notice period, breach notice time, data return and price increases.
++i Ask for the billing contact now, so the first invoice does not wait.
+
+@L8|Accepted offer becomes a customer|Y|FGM-57, FGM-01|LEAD-BR-09; ONB-RC-01; TEN-CX-01
+T:An authorised person accepted the offer|One customer record and one draft tenant exist, with nothing switched on
+a SY ~Accepted proposal and legal entity complete? -> b:Yes,c:No
+c SR ~Get the missing details -> a
+b SY Customer or draft tenant already exists? -> d:Yes,e:No
+d SR ~Same contract or a new one? -> f:New practice or add-on,g:Same,e:Separate entity
+f SR >B3 Handle as an upgrade
+g SR ~Stop; open the existing record |
+e SA Convert once; create customer and one draft tenant
+h SY Copy entity, contacts, practices, plan, price and term
+i SR ~Check the copy; mark what still needs proof
+j SY ~Customer status is Contracting -> k,l
+k SA >A2 Complete and approve the tenant
+l SR ~Tell the customer what happens next
+m SA >A13 Plan the contracts
+R:Conversion creates no user accounts, takes no payment and allows no patient data (LEAD-BR-09).;An accepted offer can be converted only once (LEAD-BR-09).;The opportunity is Won only when the order form and services agreement are signed. Until then it stays in Contracting.
+N:Super Admin, Legal and finance on conversion; customer with the next steps
+D:Customer, draft tenant, link to lead and opportunity, agreed price and term
+W:Convert to customer;Customer record;Next steps message
+I:Accepted proposal version;Legal entity name and address;Named signatory, owner and billing contact
+V:Legal entity checked against a public register or tax form;Signatory email is a work address;Every practice has an address and time zone;Owner and first administrator named, may be one person
+X:Two people convert at once => The first wins, the second sees the new customer;Legal name differs from the trading name => Keep both, contracts use the legal name;Customer was with us before => Reopen the customer record, create a new tenant, do not revive deleted data;Trial tenant exists => Link it, move only approved settings (A9);Customer changes its mind now => Close the draft with a reason, move the opportunity back or to Lost
+C:Opportunity: Negotiation → Contracting;Customer: Prospect → Contracting;Tenant: Nothing → Draft
++e Requires Super Admin authority (TEN-AUTH-12). Sales can ask for it but not do it alone.
++l One message: who contacts them, which papers come, who signs, when set-up can start.
+
+@L9|Lose, pause or reopen an opportunity|Y|FGM-57|LEAD-BR-07, 12; RET-BR-02
+T:A buyer says no, goes quiet, or cannot be served|The reason is recorded and there is a date to return, or none
+a SR ~Paused or lost? -> b:Paused,c:Lost
+b SR ~Set reason, owner and return date
+b2 SY ~On hold; remind on the date
+b3 SR ~Something changed? -> d:Yes,e:No
+d SR ~Reopen; check price and needs again
+d2 SR >L6 New proposal version
+e SR ~Set one more date, or mark as lost -> a
+c SR ~Choose reason and competitor; add a note
+f SY ~Withdraw open proposals and signature requests
+g SY ~Draft tenant exists? -> h:Yes,i:No
+h SA >A17 Close the draft safely
+i SR ~Thank them; ask what decided it
+j SY ~Opportunity is Lost; count it in reports
+k SR ~May we write again? -> l:Yes,m:No
+l SR >L3 Rest as a lead with a date
+m SY ~Mark as do not contact |
+R:Lost needs a reason from the list. "Other" needs a note.;Closing never deletes history. Records go when the retention time ends (RET-BR-02).;An old price is never honoured silently after reopening (suggested).
+N:Sales lead on lost deals above an agreed value; Legal if papers were already sent
+D:Loss reason, competitor, return date, feedback, contact permission
+W:Close an opportunity;On hold list;Loss reasons report
+I:Open opportunity;Reason in the buyer's own words
+V:Return date within 12 months (suggested);Competitor name if one was chosen;Every open request withdrawn before closing
+X:Buyer returns after closing => Reopen the same opportunity within the agreed time, else open a new one on the same account;Trial is still running => Let it end or close it now (A9);NDA was signed => Its duties continue after the loss, note the end date;Customer signs elsewhere but wants one service => New small opportunity, not a reopened one
+C:Any open stage → On hold → same stage;Any open stage → Lost;Lost → reopened with a reason
++c Reasons: price, missing feature, other EHR, no decision, chose another product, not eligible, no reply.
+
+@L10|Keep the pipeline moving|Y|FGM-57|LEAD-BR-06, 12
+T:Every working day, and at the weekly review|No lead or opportunity is without an owner, next step or true date
+a SY ~Check each open record every day
+b SY ~What is wrong? -> c:No owner,d:Date missed,e:No activity,f:Nothing
+f SY ~Leave it; add to totals -> m
+c SM ~Assign an owner -> g
+d SY ~Remind the owner
+d2 SY ~Still missed after two reminders? -> h:Yes,g:No
+h SM ~Reassign or decide with the owner -> g
+e SR ~Update, pause or close it -> g
+g SY ~Record who changed what
+m SM ~Weekly review by stage and expected month
+n SM ~Close date moved too often? -> o:Yes,p:No
+o SM ~Ask for proof or move it back a stage -> p
+p SM ~Share the forecast with onboarding and finance
+q OB >A15 Plan set-up capacity
+r SR >L9 Close dead deals
+R:A stage changes only when its exit rule is met, not because time has passed (suggested).;Only platform staff see leads and opportunities (LEAD-BR-11).
+N:Owner every morning; sales lead on missed dates; onboarding on expected signings
+D:Stage history, time in each stage, forecast snapshot, reassignment
+W:Pipeline board;My follow-ups;Unowned records;Forecast
+I:Leads and opportunities with stages;Limits for each stage, for example 14 days in Proposal
+V:Every open record has owner, next step, date and expected value;Forecast uses the price in the current proposal
+X:Owner leaves the company => Move all open records in one action, keep the history;Two owners claim one account => Sales lead decides, first logged contact counts;Many signings in one month => Onboarding agrees start dates before sales promises them;Reports and board disagree => Stage history is the truth
+C:Owner: changed with a reason;Stage: moved forward or back with a reason
++a Suggested limits: new lead 1 working day, Discovery 14 days, Proposal 14, Negotiation 21, Contracting 14.
+
+
+#A|Contracts, set-up and go-live
 @A2|Create and approve a tenant|Y|FGM-01|ONB-RC-01, 02; LEAD-BR-09; TEN-ON-01
 T:A lead is converted, or an eligible customer is set up directly|An approved tenant record exists with nothing switched on yet
 a SA Open draft from the lead, or start a new tenant
 b SY Duplicate legal entity or domain? -> c:Yes,d:No
 c SA ~Stop; review the existing tenant |
 d SA Map group, subsidiaries and practices
-e LP One tenant or several? -> f:One,g:Several
+e LP ~One tenant or several? -> f:One,g:Several
 g SA Create one record per approved tenant -> f
 f LP Region and data location allowed? -> h:Yes,y:No
 y SA ~Reject; tell the customer why |
@@ -101,8 +334,8 @@ i SA Submit for approval
 j CO Approved by a second person? -> k:Yes,l:No
 l SA Correct and resubmit -> i
 k SY Save as Draft; open the onboarding checklist
-m SA >A3 Prepare agreements
-n SA >B2 Assign the plan
+m SA >A13 Plan the contracts
+n SA >P1 Record billing details
 k2 SY Give tenant a permanent ID and history -> m,n
 R:Patient-facing functions stay off until activation.;The person who creates a tenant cannot approve it (suggested).;A practice is not a tenant (SAAS-01).
 N:Approver on submit; account owner on approval or rejection
@@ -118,12 +351,40 @@ C:Nothing → Draft;Draft → Onboarding on approval;Draft → closed on rejecti
 +i The approver sees a one-page summary with what changed since the last submission.
 +k2 The ID never changes, even if the customer changes its name.
 
+@A13|Decide which contracts are needed and when|Y|FGM-02|AGR-BR-01 to 04, 06; SEC-11
+T:A customer is in Contracting, or something changes what must be signed|One contract plan lists every paper, its signer, its deadline and what it blocks
+a LP Open the contract plan for this customer
+b LP Will DijiAccess hold or send patient data? -> c:Yes,d:No
+c LP BAA required; sign it with the main contract -> e
+d LP Mark BAA Not Applicable; reason and approver -> e
+e LP Services agreement and order form required
+f LP ~More papers needed? -> g:Yes,h:No
+g LP ~Add NDA, data terms or partner papers -> h
+h SY ~Add set-up papers with their own deadlines
+i SR ~Who can sign for the customer? -> j:Confirmed,k:Not sure
+k SR ~Ask the owner for proof of authority -> i
+j LP ~Set signing order and one signing pack
+l SY ~Show what stays off until each paper is signed
+m LP >A3 Prepare each contract
+n LP >F1 Check vendor BAAs for the plan
+R:The BAA must be signed before any real patient data enters, including test calls and the first eCW sync (AGR-BR-03).;The services agreement, order form and BAA are separate records, even if signed together (AGR-BR-01).;Legal decides which papers apply. DijiAccess tracks and blocks (AGR-BR-04).;Vendor BAAs are between DIJINATION and its vendors. The customer does not sign them.
+N:Legal on every new plan; sales and onboarding when it is ready
+D:Contract plan, required papers, signers, deadlines, blocks, authority proof
+W:Contract plan;Signers;What is blocked and why
+I:Accepted proposal;Legal entity and signatories;Services in the plan and the data they touch
+V:Each paper has type, template, signer, deadline and what it blocks;Not Applicable needs a reason and an approver;The entity on the BAA covers every practice in the plan
+X:Group with several legal entities => One BAA that lists each entity, or one each, Legal decides;Customer uses its own BAA => Legal reviews and records it as an outside template;BAA is delayed but the main contract is signed => Set up without patient data, keep eCW, live calls, texts, fax and AI off;Customer is not covered by HIPAA => Legal records why, sets other data terms;New service added later handles new data => Reopen the plan before turning it on
+C:Contract plan: Draft → Agreed → Complete;Each paper: Required or Not Applicable
++c HHS guidance: a cloud service that stores or handles patient data needs a BAA with the customer, even if the data is encrypted.
++h Number transfer letter before the transfer, text sender registration before texts, eCW access approval before the connection, go-live acceptance before activation.
++l The full list with timing is on the Contracts and signing page.
+
 @A3|Prepare, approve and send an agreement|Y|FGM-02, FGM-58|AGR-BR-01 to 10, 14; SEC-11
-T:A tenant is created, or an agreement must change|Each required agreement is sent for signature, or marked not applicable
-a LP Decide which agreements apply to this tenant
+T:The contract plan lists a paper to sign, or an agreement must change|Each required agreement is sent for signature, or marked not applicable
+a LP Take the next paper from the contract plan
 b LP Agreement needed? -> c:Yes,d:No
 d LP Mark Not Applicable, with reason and approver -> d2
-d2 SA >A5 Continue set-up
+d2 SA >A14 Check the contract gate
 c LP Already signed outside DijiAccess? -> e:Yes,f:No
 e SA >A12 Upload the signed copy
 f SA Choose an approved template
@@ -147,7 +408,7 @@ I:Draft tenant with legal entity and owner;Approved templates with version and o
 V:Signatory: full name, job title, email, confirmed authority (AGR-BR-10);Signing order, if one is needed;Request expiry date in the future;Every blank in the template filled before approval
 X:No approved template exists => Stop, ask Legal to approve one (AGR-BR-07);Terms change after sending => Void the request, make a new version, approve and send again (AGR-BR-14);Signatory leaves the customer => Void, name a new signatory, confirm authority;Template updated while a draft is open => Tell the preparer, keep the draft's version until they choose
 C:Draft → In Review → Approved to Send → Sent;In Review → Draft when returned;Any required agreement → Not Applicable, with a reason
-+a Typical set: services agreement, customer BAA, order form. Legal decides for each tenant.
++a The plan from A13 says which papers are needed, who signs and by when.
 +g Values come from the tenant record. A changed value is corrected there, not only in the document.
 +i Show the changed words side by side with the approved wording.
 +l The approver may approve or return. They do not edit the text in this step.
@@ -160,7 +421,7 @@ c SA Correct the address; void and send again
 c2 SA >A3 New version or request
 b SG Open link; still valid? -> d:Yes,e:No
 e SY Signature Request Expired; alert the owner -> c
-d SG Verify identity
+d SG ~Verify identity
 f SY Identity confirmed? -> g:Yes,h:No
 h SY ~Tries left? -> d:Yes,i:No
 i SA Lock the link; contact the signatory another way -> c
@@ -177,7 +438,8 @@ s SY Partially Signed; notify the next in order -> a
 r SA DIJINATION signatory signs the same version
 t SY Status Executed; lock file; seal evidence
 u SY Send a copy to every party
-v SA >A5 Next checklist step
+v SA >A14 First contracts: open set-up
+v2 SA >A5 Later agreements: update the checklist
 w SA >A12 Manage the contract
 R:Signing does not make the person an owner, administrator or user (TEN-AUTH-14).;Signatures never carry over from one version to another (AGR-BR-14).;An uncertain result is never shown as Executed (AGR-BR-19).;An executed agreement does not activate a tenant by itself (AGR-BR-19).
 N:Signatories on request and reminders; owner on decline, expiry and failure; all parties on execution
@@ -201,8 +463,9 @@ c LP Compare versions; download with evidence |
 d SA Upload signed copy; status Pending Verification
 h LP Copy complete and signatory valid? -> i:Yes,j:No
 j LP Rejected with reason; ask for a new copy -> d
-i LP Executed; marked as signed outside -> i2,s
+i LP Executed; marked as signed outside -> i2,i3,s
 i2 SA >A5 Update the checklist
+i3 SA >A14 First contracts: open set-up
 e LP Link amendment to the original
 k SA >A3 Prepare the amendment
 f SA Unsigned request? -> l:Yes,g:No
@@ -228,10 +491,72 @@ C:Pending Verification → Executed or Rejected;Executed → Superseded, Expired
 +g Continuing duties can include data return, retention and confidentiality.
 +n List each service, tenant and practice that depends on this agreement.
 
+@A14|Open a signed customer for set-up|Y|FGM-02, FGM-06|AGR-BR-03, 19; ONB-RC-02 to 04
+T:The first contracts are signed|Set-up may start, with clear limits on what is still off
+a SY Order form and services agreement executed? -> b:Yes,c:No
+c SR ~Chase the signature; see who has not signed
+c2 SR ~Signed by the deadline? -> a:Yes,c3:No
+c3 SR >L9 Pause or lose the deal
+b SY ~Opportunity is Won; customer is Signed
+d SY BAA executed? -> e:Yes,f:No
+f SY Block patient data; allow plain set-up only -> g
+e SY Lift the BAA block on set-up -> g
+g FN ~First payment or approved terms in place? -> h:Yes,i0:No
+i0 FN ~Check the first invoice was sent -> i,i2
+i FN >P2 Send the first invoice
+i2 CO ~Start before payment? -> h:Approved,j:No
+j SY ~Hold set-up; show the reason to both sides -> g
+h SR ~Hand over: promises, needs, dates, people
+k OB ~Handover complete? -> l:Yes,m:No
+m SR ~Fill the gaps -> k
+l SY ~Customer is Onboarding; manager named -> n,o
+n SA >B2 Assign the plan
+o OB >A15 Hold the kickoff
+R:Signing alone does not activate a tenant (AGR-BR-19).;Without the BAA only plain set-up may go on. No eCW sync, live calls, texts, fax or AI (AGR-BR-03).
+N:Onboarding, finance and account owner when opened; customer with the name of their manager
+D:Gate result, payment position, handover note, onboarding manager
+W:Contract and payment gate;Sales handover;Customer record
+I:Executed order form and services agreement;BAA status;Billing details and payment terms (P1);Discovery notes and promises
+V:The same legal entity on order form, services agreement, BAA and invoice;Handover lists needs, promises, risks, dates, contacts and phone carrier;Early start has an approver, reason and end date
+X:Customer paid but has not signed => Hold the money as unapplied, start nothing, finish the signature;Order form signed, BAA refused => Do not go live, Legal and sales decide to change scope or end;Different legal entity paid => Finance confirms with both before applying it;Sales promised something not in the contract => Decide before kickoff, put it in writing;Customer wants to start tomorrow => Show the earliest safe date from the plan
+C:Opportunity: Contracting → Won;Customer: Contracting → Signed → Onboarding
++b From here the account owner keeps the relationship. The onboarding manager runs the set-up.
++h The onboarding manager must not have to ask the customer again for anything sales already knows.
+
+@A15|Kickoff and set-up plan|Y|FGM-06|ONB-RC-02, 03; TEN-ON-03
+T:A signed customer is opened for set-up|Both sides agreed who does what, by when, and the go-live date
+a OB ~Book kickoff with owner, administrator, IT and billing
+b CU ~Right people attended? -> c:Yes,d:No
+d OB ~Hold a short follow-up with the missing person -> c
+c OB ~Confirm goals, practices, services and first live practice
+e OB ~Collect set-up facts in one form
+f CU ~Facts complete? -> g:Yes,h:No
+h OB ~List what is missing, with owner and date -> f
+g OB ~One go-live, or practice by practice? -> i:One,j:In stages
+i OB ~Set one date -> k
+j OB ~Order the practices; pilot first -> k
+k OB ~Plan long items first: numbers, texts, eCW
+l CU ~Both sides accept the plan? -> m:Yes,n:No
+n OB ~Change dates or scope; note why -> k
+m SY ~Plan is active; reminders start -> o,p,q
+o OB >A5 Work through the checklist
+p OB >A16 Plan the training
+q OB >A17 If it stalls
+R:Dates that depend on carriers, texting registration or eCW are shown as estimates, not promises (suggested).;Every step has one owner by name, on one side only.
+N:Both teams with the plan; owner each week with progress
+D:Kickoff notes, set-up form, plan, go-live order, contacts
+W:Kickoff agenda;Set-up form;Set-up plan;Weekly status
+I:Handover note from A14;Onboarding manager with free time;Contract dates
+V:Contacts for owner, administrator, IT, phones, eCW, billing and clinical lead;Current phone bill, list of numbers, hours and holidays for each practice;Staff list with roles and practices;Go-live is not on a Friday, before a holiday or during an eCW upgrade (suggested)
+X:Customer has no IT person => Ask for their outside IT company, get written approval to talk to them;A practice is moving building => Leave it for the last stage;Customer wants a date earlier than the carrier allows => Offer temporary forwarding while numbers move;Key person leaves in the middle => Repeat kickoff with the new person, update access;Scope grows at kickoff => Send to sales as a change, do not add it silently
+C:Onboarding: Not started → Planned → In progress
++e Ask only for what is not already on the customer record. No patient information in this form.
++k These three depend on other companies and usually take the longest.
+
 @A4|Automatic tenant provisioning|Y|FGM-05|ONB-RC-04; TEN-ON-02
 T:The tenant is approved and a plan is assigned|The tenant workspace exists with approved defaults, or is fully rolled back
 a SY Read approved plan, region and template version
-b SY Create isolated data store
+b SY ~Create isolated data store
 c SY Create file storage, secrets and message channels
 d SY Load defaults: roles, policies, SOP and message templates
 e SY Apply modules, seats, locations and limits
@@ -298,7 +623,8 @@ C:Step: Not started → In progress → Done;In progress → Blocked → In prog
 @A6|Phone numbers and VoIP set-up|Y|FGM-06, FGM-16|TEN-COM-01
 T:Phone set-up is requested for a tenant or practice|Numbers ring in the right queue under the right tenant
 a TA List numbers, queues, hours and call routes
-b TA Keep existing numbers? -> c:Yes,d:No
+b TA Keep existing numbers? -> c0:Yes,d:No
+c0 CU ~Sign the number transfer letter
 c VT Start number transfer with the carrier
 e VT Transfer accepted? -> f:Yes,g:No
 g TA Correct account details -> c
@@ -336,7 +662,7 @@ c SY Store secrets for this tenant only
 d SY Connection test passes? -> e:Yes,f:No
 f TA Fix credentials, scope or network access -> b
 e EC Report which actions are allowed
-g SY Can we write appointments? -> h:Yes,i:No
+g SY ~Can we write appointments? -> h:Yes,i:No
 h SY Turn on direct booking -> j
 i SY Turn on pending-entry booking -> j
 j EC Return patients, providers and visits
@@ -362,9 +688,32 @@ C:Connection: Not set → Testing → Connected;Connected → Failing → Connec
 +l The admin compares names, times, providers and status with eCW.
 +m Set sync times and an alert when the last good sync is too old.
 
+@A16|Train staff before go-live|Y|FGM-06, FGM-07|ON-BR-03 to 05
+T:Roles and practices are set up|Each person can do their main tasks before real patients are involved
+a OB ~Choose sessions by role and practice
+b TA ~Confirm who attends and when
+c OB ~Train on demo data: calls, texts, booking, tasks
+d ST ~Do the role's practice tasks
+e OB ~Can do the tasks alone? -> f:Yes,g:No
+g OB ~Repeat the weak part one to one -> d
+f SY ~Record who finished, and the version trained
+h OB ~Anyone still untrained? -> i:Yes,j:No
+i TA ~New date, or no live access yet -> d
+j TA ~Name one champion in each practice
+k OB >A8 Ready for go-live test
+R:Training uses fictional patients only.;A person who was not trained does not get live patient access on day one (suggested).
+N:Staff before each session; administrator on missing people
+D:Session, attendance, result by role, champion
+W:Training plan;Attendance;Role tasks;Quick guides
+I:Invited staff with roles (E3);Demo data;Approved procedures for the practice
+V:Agents, front desk, fax staff, supervisors and administrators each have their own task list;Enough people trained to cover every shift
+X:Staff miss the session => Short recording plus the same tasks, then a check;New person joins after go-live => The champion runs the same tasks within the first week;Screen changed after training => Send a short note, repeat only if a task changed;Practice cannot close the phones to train => Train in two groups
+C:Training: Planned → Done → Refreshed;Person: Invited → Trained
++d Main tasks: answer, find the patient, book, text, take a message, hand over an urgent call.
+
 @A8|Readiness test and go-live|Y|FGM-07|SAAS-05; ON-BR-03 to 05
 T:The checklist is complete|The tenant is Active with only the approved channels on
-a SY Check agreements, plan, phone, eCW and staff access
+a SY Check contracts, BAA, payment, phone, eCW, training
 b SY Any mandatory item open? -> c:Yes,d:No
 c SA Show gaps and owners
 c2 SA >A5 Return to checklist
@@ -383,14 +732,15 @@ o SA ~Switch channels off; use fallback plan -> g
 n SY Tenant is Active; start usage metering
 p SY >B6 Meter usage
 q SA >A10 Early support
-n2 SY Notify owner, staff and provider team -> p,q,r,s
+q2 FN >P2 Bill from the agreed start date
+n2 SY Notify owner, staff and provider team -> p,q,q2,r,s
 r PT >G1 Patients can call
 s FX >J6 Faxes can arrive
 R:Passing technical tests is not enough. The business owner must accept (ON-BR-05).;Calls, SMS and text-back stay off until both sides approve.;Each practice is accepted separately if several go live (ON-BR-07).
 N:Owner, staff and provider team on go-live and on switch-off
 D:Readiness report, scenario result, acceptance, activation event
 W:Readiness review;Scenario runner;Owner acceptance;Go-live approval
-I:Complete checklist;Agreements executed or verified;Test staff and test numbers;Written fallback plan for phones, texts and eCW
+I:Complete checklist;Services agreement, order form and BAA executed or verified;First payment confirmed, or approved terms;Staff trained (A16);Test staff and test numbers;Written fallback plan for phones, texts and eCW
 V:Each practice has its own test result;Tester, time and proof recorded for every scenario;Acceptance names the owner, date and accepted restrictions
 X:A test fails after acceptance => Withdraw acceptance for that part, fix and retest;Owner is away on the day => Move the date, no one else accepts unless named;First live call fails => Turn channels off and return to the old route;Only some practices are ready => Go live per practice, others stay off (ON-BR-07)
 C:Onboarding → Active, when owner accepts and operator approves;Go-live: Planned → Live or Rolled back
@@ -401,8 +751,11 @@ C:Onboarding → Active, when owner accepts and operator approves;Go-live: Plann
 +m Staff call in from an outside phone and check the screen, log and text.
 
 @A9|Trial tenant and conversion|Y|FGM-08|ONB-RC-05; TEN-ON-04; SUB-BR-09
-T:A prospect is approved for a trial|The trial becomes a paid tenant or is closed safely
-a SA Approve eligibility, length and limits
+T:An opportunity or prospect asks for a trial|The trial becomes a paid tenant or is closed safely
+a SA Eligible, with length and limits agreed? -> a3:Yes,a2:No
+a2 SA Decline with a reason; no tenant is created -> a4
+a4 SR >L6 Go on with a proposal
+a3 SR ~Prospect accepts the trial terms
 b SY Create trial tenant with demo data
 c SY Block real patients, eCW and live channels
 d CU Try guided scenarios with demo data
@@ -410,13 +763,14 @@ e SY Real patient data detected? -> f:Yes,g:No
 f SA ~Stop entry, remove data, inform privacy lead -> d
 g SY Send reminders before expiry
 h CU Wants to subscribe? -> i:Yes,j:No
-j SA Extend the trial? -> k:Yes,l:No
+j SA ~Extend the trial? -> k:Yes,l:No
 k SY Set new expiry; keep limits -> d
 l SY Close access; delete demo tenant
 l2 SY >C8 Keep the closure record
+l3 SR >L9 Record the loss or pause
 i SA Choose plan and settings to keep
 m SY ~Clear demo data; keep approved settings
-n SA >A3 Agreements first
+n SR >L6 Send the proposal, then the contracts
 m2 SY Run the normal onboarding gates -> n
 R:Conversion uses the same gates as a new customer. It is not a shortcut.;Trials use demo or test data only.
 N:Prospect at start, before expiry and on closure; account owner on low use
@@ -430,6 +784,35 @@ C:Draft → Trial → Active, after normal onboarding gates;Trial → Expired �
 +c Check names and numbers typed in. Warn when they look real.
 +g Send at agreed points, for example 7, 3 and 1 days before the end.
 +i Offer to keep branding, roles and templates. Demo patients and messages never move.
+
+@A17|Set-up stalls, changes or is cancelled|Y|FGM-06, FGM-12|ONB-RC-03, 06; TEN-CX-13
+T:Set-up misses its dates, or either side wants to stop before go-live|Set-up is back on track, on hold with a date, or closed cleanly
+a OB ~Find what is waiting, and for whom
+b OB ~What is the cause? -> c:Customer,d:Carrier or eCW,e:DIJINATION,f:Wants to stop
+c OB ~Contact owner; agree a new date -> g
+d OB ~Escalate to the vendor; plan a workaround -> g
+e SA ~Assign help; tell the customer the truth -> g
+g CU ~Back on track? -> h:Yes,i:No
+h OB >A5 Continue set-up
+i CO ~Put on hold? -> j:Yes,f:No
+j CO ~Approve hold: end date and effect on billing
+j2 SY ~Hold ends: remind both sides -> a
+f LP ~Contract signed? -> k:Yes,l:No
+l SA ~Void open requests; close the draft -> p
+k LP ~Apply notice, fees and refund terms -> m,n,o
+m FN >P4 Credit or refund
+n SA >C6 Disconnect what was connected
+o LP ~Return or delete any patient data; keep proof
+p SY ~Customer is Closed before go-live; reason kept |
+R:Set-up on hold always has an end date and an approver.;If patient data was loaded, the return and deletion rules apply even before go-live (ONB-RC-06).;Stop a number transfer before the old service is lost.
+N:Account owner, finance and Legal on hold or stop; customer in writing
+D:Delay reason, hold approval, stop request, refund decision, deletion proof
+W:Delay review;Hold request;Close before go-live
+I:Set-up plan with dates;Contract terms on notice and refunds;List of what is already connected
+V:Hold end date no more than 90 days away (suggested);Numbers returned or released are listed one by one;All staff access closed
+X:Customer goes silent => Three attempts by two channels, then a written notice from the account owner;Numbers already moved => Keep them working until the customer names a new carrier;Practice is sold during set-up => Stop, see change of ownership (C10);Customer blames a missing feature => Compare with the written promises in the handover;Customer returns within the hold => Restart from the last finished step
+C:Onboarding: In progress → On hold → In progress;Onboarding → Closed before go-live;Customer: Onboarding → Closed
++k The order form or services agreement should say which fees stay due.
 
 @A10|Early support and adoption|Y|FGM-11|ON-BR-04
 T:The tenant goes live|The customer uses the platform confidently and support becomes routine
@@ -445,6 +828,7 @@ e SA ~30-day review with the owner
 j CU ~Owner agrees to close early support? -> k:Yes,d:No
 k SA ~Hand over to standard support
 l SA >B5 Plan the renewal
+m SR >L2 Customer refers another practice
 R:Agree the length of early support with each customer
 N:Account owner when usage drops
 D:Health score, review notes, support owner
@@ -466,7 +850,7 @@ a SA Create or copy a plan or add-on
 b SA Set modules, seats, practices, limits, price fields
 c SY Rules conflict? -> d:Yes,e:No
 d SA Fix missing or clashing rules -> b
-e CO Commercially approved? -> f:Yes,g:No
+e CO ~Commercially approved? -> f:Yes,g:No
 g SA Revise with comments -> b
 f SY Publish new version with start date
 h CO ~Existing customers affected? -> i:Yes,j:No
@@ -476,7 +860,7 @@ j SA Ready to assign -> j2
 l SA >B2 Assign to a tenant
 m SA ~Later: retire from sale; existing customers keep it |
 j2 SY Show in catalogue -> l,m,n
-n SA >A0 Show plans on the website
+n SA >L1 Show plans on the website
 R:Plans are data, not code. No price or limit is hard-coded (SUB-BR-02).;A published version is never edited. Changes create a new version.
 N:Approver on submit; commercial team on publish
 D:Plan, version, add-on, entitlement, limit, approval
@@ -502,14 +886,14 @@ h SY Publish entitlements to web, API, jobs, mobile
 i SY All services confirm? -> j:Yes,k:No
 k SY Retry; alert if still out of step -> h
 j TA See plan, modules, limits and renewal date
-l SY >A4 Provision the workspace
+l SY >A4 First plan: provision the workspace
 m SY >B6 Start counting usage
 j2 SY Record the assignment history -> l,m
 R:Four separate checks on every action: plan, role, location, and contract or privacy (SUB-BR-04).;Tenant admins can view the plan but not change it.;The server decides. A hidden button is not enough.
 N:Tenant owner on start; operator if a service is out of step
 D:Subscription, term, entitlement snapshot, assignment history
 W:Assign subscription;Subscription detail;Tenant: my plan and usage
-I:Approved tenant;Published plan version;Accepted offer and special terms
+I:Approved tenant;Signed order form and services agreement for a first plan (A14);Published plan version;Special terms
 V:Start date, term length and renewal date;Seats and practices not below what is already in use;Special terms carry an approver
 X:Service does not confirm new rights => Retry, keep the old rights, alert the operator;Start date passes without approval => Do not start, tell the account owner;Two plan changes on the same day => Apply in approval order, show both
 C:Scheduled → Active;Active → Change scheduled → Active
@@ -523,13 +907,18 @@ a TA Request more seats, practices or a module
 b SY Show current plan, usage and options
 c CU ~Owner confirms the request? -> d:Yes,z:No
 z SY Close the request |
-d SA Quote and effective date agreed outside the app
+d SR ~Send a quote with price and start date
+d1 CU ~Accepted in writing? -> d2:Yes,z:No
+d2 LP ~Needs a new paper or a wider BAA? -> d4:Yes,e:No
+d4 LP ~Wait for the signature before the start date -> d3,e
+d3 LP >A13 Reopen the contract plan
 e CO Approved? -> f:Yes,g:No
 g SA Reply with reason |
 f SY New module handles patient data? -> h:Yes,i:No
 h LP Vendor and agreement cover it? -> i:Yes,j:No
 j SA >F1 Approve the vendor first
-i SY Apply on date; no break in service
+i SY Apply on date; no break in service -> k,i2
+i2 FN >P2 Bill the change
 k SA Module needs set-up? -> l:Yes,m:No
 l SA >A5 Run the set-up steps
 m SY Notify owner; update usage limits |
@@ -537,7 +926,7 @@ R:A new module can bring a new vendor, so agreements are checked again.;An upgra
 N:Owner on approval and start; admin when the module is ready
 D:Change request, approval, new entitlement snapshot
 W:Request a change;Change review;Scheduled changes
-I:Request from an authorised tenant admin;Current plan, usage and open limits;Price and date agreed outside the app
+I:Request from an authorised tenant admin;Current plan, usage and open limits;Price from the catalogue and a wanted date
 V:What is requested, how many, wanted date and reason;Owner confirmation if the admin is not the owner;Vendor approval if the module handles patient data
 X:Need is urgent => Offer a short override while approval runs (B9);Vendor BAA is missing => Keep the module off, start vendor approval;Set-up is not finished on the date => Keep the module off, move the date
 C:Request: New → Quoted → Approved → Applied;New → Withdrawn or Refused
@@ -584,14 +973,16 @@ f SA >C4 Start cancellation
 g SA ~Escalate; contact the owner directly
 h CU ~Replied before term end? -> d:Yes,i:No
 i SA >B8 Enter grace
-e SA Record new term and terms version
+e SA Record new term, price and terms version
 j CO Approved? -> k:Yes,l:No
 l SA Renegotiate -> d
 k SY Start new term on the date; no interruption
-m SY Agreement or BAA also expiring? -> n:Yes,o:No
+m SY Agreement or BAA also expiring? -> n1:Yes,o:No
+n1 LP ~Renew it before the new term starts -> n,o
 n LP >F2 Renew the agreement
-o SY Notify both sides; reset period counters |
-R:Renewal, agreement expiry and BAA expiry are three different dates.;Renewal is recorded by staff. There is no in-app payment.
+n2 FN >P2 Bill the new term
+o SY Notify both sides; reset period counters -> n2
+R:Renewal, agreement expiry and BAA expiry are three different dates.;An unpaid invoice does not block the talk about renewal, but it is shown in the review.
 N:Owner and account owner at each reminder; legal if an agreement also ends
 D:Renewal task, decision, new term
 W:Renewal calendar;Renewal decision;Term history
@@ -620,9 +1011,10 @@ l SA Investigate; adjust with reason -> j
 m TA Tenant views usage by practice
 n TA Disputes a figure? -> o:Yes,p:No
 o SA Review the evidence; reply -> l
-p CO Export for external invoicing
+p CO ~Hand over approved totals for billing
+p2 FN >P2 Add extra use to the invoice
 q SA >J10 Provider reporting
-R:Meter separately: minutes, SMS/MMS, fax pages, AI, storage, seats, practices, numbers (SUB-BR-05).;Closed periods change only through a recorded adjustment.;Invoices are produced outside DijiAccess.
+R:Meter separately: minutes, SMS/MMS, fax pages, AI, storage, seats, practices, numbers (SUB-BR-05).;Closed periods change only through a recorded adjustment.;Invoices use closed periods only.
 N:Commercial team on differences; tenant admin on period close
 D:Usage event, meter, period total, adjustment, dispute
 W:Usage dashboard;Event drill-down;Reconciliation;Dispute
@@ -642,7 +1034,7 @@ b SY Warn tenant admin and Super Admin
 b2 TA Reduce use, or request more
 d TA >B3 Upgrade or add-on
 b3 TA Decide the next step -> d
-c SY What does the plan allow? -> e:Soft limit,f:Hard limit
+c SY ~What does the plan allow? -> e:Soft limit,f:Hard limit
 e SY Continue; record overage -> b
 f SY Live call or urgent patient task? -> g:Yes,h:No
 g SY Let it finish; record as exception -> b
@@ -663,26 +1055,29 @@ C:Normal → Warning → At limit → Over limit;At limit → Normal on reset, u
 +h The message says what was not done and what still works.
 
 @B8|Overdue account and grace period|Y|FGM-11|SUB-BR-09
-T:Finance reports a late payment or the term ends unsigned|The account is back in good standing or moves to suspension
-a CO Finance marks the account overdue
+T:An invoice is overdue, a payment failed, or the term ends unsigned|The account is back in good standing or moves to suspension
+a FN Mark the account overdue; name the invoice
 b SA Correct customer, amount and date? -> c:Yes,d:No
 d CO Clear the flag; log the correction |
-c SY Start grace; service continues
+c SY ~Start grace; service continues
 e SY Notify owner; show banner to admins only
-f CU Response? -> g:Settled,h:Disputed,i:None
-g CO Finance confirms settlement
+f CU Response? -> g0:Says paid,h:Disputed,i:None
+g FN >P3 Record the payment
+g2 FN ~Money confirmed? -> j:Yes,i:No
 j SY End grace; back to Active |
-h SA Pause the clock; review the dispute
-k CO Dispute upheld? -> d:Yes,e:No
+h SA Pause the clock -> h2,h3
+h2 FN >P5 Review the dispute
+h3 FN ~Part or all still due? -> e:Yes,d:No
+g0 FN ~Check the bank or Stripe -> g,g2
 i SY Send final notice before the deadline
 l SA Extend for a good reason? -> c:Yes,m:No
 m SA >C1 Suspend the tenant
-R:Payment itself is handled outside DijiAccess. Only the standing is recorded.;Staff and patients never see payment messages.
+R:Manual and Stripe payments follow the same grace steps.;Staff and patients never see payment messages.
 N:Owner at start, midpoint and final notice; account owner throughout
 D:Standing, grace period, notice, dispute
 W:Account standing;Grace timeline;Dispute review
-I:Overdue notice from finance, outside the app;Grace length and notice dates;Registered owner contact
-V:Overdue date, reference and amount held by finance only;Extension needs a reason, approver and new date
+I:Overdue invoice (P2) or failed Stripe payment (P9);Grace length and notice dates;Registered owner contact
+V:Overdue date, invoice number and amount, seen by finance and the account owner only;Extension needs a reason, approver and new date
 X:Wrong customer was marked => Clear at once, apologise, log the correction;Customer pays on the last day => Stop suspension, confirm in writing;Contact details are old => Call another registered person before the final notice
 C:Active → Grace → Active;Grace → Suspended;Grace clock: Running → Paused → Running
 +c Everything keeps working. Only administrators see the banner.
@@ -716,6 +1111,322 @@ C:Requested → Approved → Active → Ended;Requested → Declined
 +i Warn the account owner in time to decide before it ends.
 
 
+#P|Invoices, payments and Stripe
+@P1|Set up billing details and payment terms|Y|FGM-04|SUB-BR-01, 02
+G:Now, by hand
+T:An offer is accepted, or billing details change|Finance can send a correct invoice without asking again
+a SR ~Enter billing contact from the accepted offer
+b BC ~Confirm legal name, address and tax details
+c BC ~Purchase order needed? -> d:Yes,e:No
+d BC ~Give the number and its end date -> e
+e FN ~Tax exempt? -> f:Yes,g:No
+f FN ~Check the certificate and its end date -> g
+g FN ~Set currency, cycle, due days and method
+h CO ~Special terms? -> i:Yes,j:No
+i CO ~Approve terms; set an end date -> j
+j SY ~Billing profile is Ready
+k FN >P2 Create the first invoice
+l FN >P7 Later: pay through Stripe
+R:DijiAccess never stores card or bank account numbers of a customer.;The billing contact gets invoices only. It gives no access to patient data.;The paying company and the contract entity may differ, but the difference is recorded.
+N:Billing contact on confirmation; finance on every change
+D:Billing profile, purchase order, tax certificate, terms, approval
+W:Billing details;Payment terms;Tax papers
+I:Accepted offer or signed order form;Billing contact name and email
+V:Legal name, address, billing email and phone;Due days from a list: on receipt, 15, 30 or 45;Method now: bank transfer or check;A change of our own bank details is never sent by email alone (suggested)
+X:One group pays for several tenants => One payer linked to each tenant, invoice lines show the tenant;Customer needs a vendor form filled in => Finance completes it, keep a copy;Email asks to change billing details => Confirm by calling a known number, to stop fraud;Purchase order runs out => Ask for a new one 30 days before
+C:Billing profile: Missing → Ready → Changed
+
+@P2|Create and send an invoice|Y|FGM-10, FGM-11|SUB-BR-05, 07; TEN-ADM-06
+G:Now, by hand
+T:A contract is signed, a period starts, or an extra charge is due|One correct invoice reached the billing contact and has a due date
+a SY ~What is billed? -> b:First invoice,c:Next period,d:Extra use or change
+b SY ~Set-up fees and first period from the order form -> e
+c SY ~Recurring plan, seats and practices -> e
+d SY ~Approved overage, add-on or part period -> e
+e SY ~Create draft: lines, dates, tax, total
+f FN ~Matches contract and usage? -> g:Yes,h:No
+h FN ~Correct the draft; note why -> e
+g FN ~Approve; give the next invoice number
+i SY ~Send to billing contact; show in Billing
+j SY ~Delivered? -> k:Yes,l:No
+l FN ~Correct the address; send again -> i
+k SY ~Due date near or passed? -> m:Paid,n:Reminder,o:Overdue,q:Customer objects
+n SY ~Send a friendly reminder -> k
+m FN >P3 Record the payment
+o FN >B8 Overdue and grace
+q FN >P5 Review the objection
+R:An invoice that was sent is never edited. It is corrected with a credit note (P4).;Invoice numbers have no gaps and no repeats.;Invoice lines show counts such as minutes and pages. They never show patients.
+N:Billing contact on invoice and reminders; account owner when overdue
+D:Invoice, lines, number, contract link, sent and opened times, reminders
+W:Invoice list;Draft invoice;Invoice preview;Customer billing page
+I:Billing profile that is Ready (P1);Signed order form with prices;Closed usage period for extra use (B6)
+V:Total equals lines plus tax minus credits;Purchase order number shown if required;Due date from the agreed terms;No second invoice for the same tenant, period and charge
+X:Price in contract differs from catalogue => The signed order form wins;Go-live moved => Use the billing start rule in the contract, not the planned date;Total is zero because of a credit => Send it for information, mark as settled;Customer wants one invoice per practice => Split by practice, same terms;Trial customer => No invoice until the trial converts
+C:Invoice: Draft → Approved → Sent → Paid;Sent → Partly paid → Paid;Sent → Overdue;Draft → Discarded
++n Suggested: 7 days before the due date, on the date and 3 days after.
++i Send as a link and PDF. The link needs sign-in or a one-time code.
+
+@P3|Record and confirm a manual payment|Y|FGM-11|SUB-BR-09
+G:Now, by hand
+T:Money arrives by bank transfer or check|The payment is matched, confirmed by a second look and shown on the account
+a FN ~See the payment in the bank or receive the check
+b FN ~Invoice number given? -> c:Yes,d:No
+d FN ~Match by payer, amount and date; ask if unsure
+d2 FN ~Match found? -> c:Yes,e:No
+e FN ~Keep as unapplied money; contact the payer -> d2
+c FN ~Record amount, date, method and bank reference
+f FN ~Money cleared in our bank? -> g:Yes,h:Not yet,i:Returned
+h SY ~Show as Pending, not paid -> f
+i FN ~Reverse it; tell the payer -> r
+r FN >B8 Treat as unpaid
+g FN ~Amount equal to the invoice? -> j:Equal,k:Less,l:More
+k FN ~Partly paid; ask for the rest -> n
+l FN ~Hold the extra as credit, or refund -> n
+j SY ~Invoice is Paid -> n
+n FN ~Second person confirms? -> o:Yes,p:No
+p FN ~Correct the entry; keep the old one -> c
+o SY ~Send receipt; update the account standing -> s,t
+s SA >A14 First payment: open set-up
+t FN >P11 Match at month end
+R:A promise, a screenshot or a check in the post is not a payment. Only cleared money counts.;The person who records a payment does not confirm it (suggested).;DijiAccess records payments now. The money moves through the bank, outside the platform.
+N:Billing contact with a receipt; account owner on part payment or return
+D:Payment, method, bank reference, matched invoice, unapplied money, confirmation
+W:Record a payment;Unmatched payments;Confirm payments;Receipt
+I:Sent invoice;Bank statement or check;Finance user with the right to record
+V:Amount above zero and in the invoice currency;Payment date not in the future;Bank reference or check number required;Same reference cannot be used twice
+X:One payment covers three invoices => Split it, oldest first unless the payer says otherwise;Two payments for one invoice => Keep the second as credit, ask before refunding;Bank fee makes it short => Accept within the approved limit, or bill the rest;Check bounces after confirmation => Reverse, restore the due date, start grace;Payment comes from an unknown company => Do not apply until the customer confirms in writing;Paid in the wrong currency => Record what the bank received, settle the difference
+C:Payment: Recorded → Pending → Confirmed;Confirmed → Returned;Invoice: Sent → Partly paid → Paid
+
+@P4|Correct an invoice: credit, refund or write-off|Y|FGM-11|SUB-BR-07, 09; TEN-ADM-09
+G:Now, by hand
+T:An invoice is wrong, service was not delivered, or money cannot be collected|The account is right again and every change can be traced
+a FN ~Link the request to an invoice and a reason
+a2 FN ~Can the money still be collected? -> b:Yes,w:No
+b FN ~Already paid? -> c:Yes,d:No
+d FN ~Whole invoice wrong? -> e:Yes,f:No
+e CO ~Approve cancel by full credit note -> g
+f CO ~Approve a part credit -> g
+c BC ~Keep as credit, or pay back? -> f:Credit,h:Pay back
+h CO ~Approve refund amount? -> h2:Yes,j:No
+h2 FN ~Paid through Stripe? -> h3:Yes,i:No
+h3 FN >P10 Refund in Stripe
+j FN ~Explain the reason in writing |
+i FN ~Pay back by bank to the verified payer
+k FN ~Second person confirms it was sent -> l
+g SY ~Create numbered credit note; update balance
+l SY ~Send the note; add to history
+m FN ~New invoice needed? -> n:Yes,o:No
+n FN >P2 Send the corrected invoice
+o SY ~Account is correct |
+w CO ~Cannot be collected: approve write-off -> l
+R:Nothing is deleted. A credit note always points to its invoice.;Refunds go back to the payer who sent the money, by the same way where possible (suggested).;A write-off closes the books. It does not cancel the contract by itself.
+N:Billing contact with each credit or refund; account owner on write-off
+D:Credit note, refund, write-off, reason, approvals
+W:Correct an invoice;Refund approval;Credit notes
+I:Invoice and payment history;Contract terms on refunds and service credits
+V:Credit is not more than the invoice;Reason from a list plus a note;Refund account confirmed by a call to a known number
+X:Outage earned a service credit => Take the outage record as proof, add it to the next invoice;Customer closed their bank account => Verify the new one with the owner, not only the billing contact;Refund asked after a dispute was lost => Point to the decision, reopen only with new facts;Credit is larger than all open invoices => Keep it on the account or pay it back at closure
+C:Invoice: Sent or Overdue → Credited;Paid → Refunded or Partly refunded;Overdue → Written off
+
+@P5|Customer disputes an invoice|Y|FGM-10, FGM-11|SUB-BR-07; TEN-ADM-09
+G:Now, by hand
+T:A customer says an invoice is wrong|The disputed part is decided and the clock is right for both sides
+a BC ~Say which line is wrong and why
+b FN ~Record the dispute; pause the clock for that part
+c FN ~What is it about? -> d:Usage,e:Price or term,f:Service quality
+d FN ~Compare with meter and vendor records -> g
+e CO ~Compare with the signed order form -> g
+f SP ~Compare with incident and support records -> g
+g CO ~Customer is right? -> h:Yes,i:Partly,j:No
+h FN >P4 Correct the invoice
+i FN ~Offer a part credit with proof -> k
+j FN ~Send the proof; set a new due date -> k
+k BC ~Accepts? -> l:Yes,m:No
+l SY ~Close the dispute; clock runs again
+l2 FN >P3 Wait for payment
+m CO ~Escalate to the owner; follow the contract -> g
+R:The part that is not disputed stays due.;While a dispute is open, the service is not limited for the disputed amount.;Proof shows counts and dates only, never patient details.
+N:Billing contact at each step; account owner; Legal if it is not solved
+D:Dispute, reason, proof, decision, paused days
+W:Open a dispute;Dispute review;Usage proof
+I:Invoice number and line;Usage records for the period;Signed order form
+V:Reason and amount in dispute;Sent within the time in the contract;Decision has a name and a date
+X:Dispute comes after payment => Handle it the same way, result is a credit;Customer disputes every month => Meet them, fix the cause: meter, contract or wording;Someone without authority disputes => Accept the message, confirm with the billing contact;Meter was wrong for many customers => Stop invoices for that line, correct all of them
+C:Dispute: Open → In review → Upheld, Partly upheld or Refused;Invoice: Sent → Disputed → Sent or Credited
+
+@P6|Turn on Stripe for the platform|Y|FGM-04|AGR-BR-05; SUB-BR-09
+G:Later, when Stripe is approved
+T:DIJINATION decides to accept online payments|Stripe is tested and can be used for chosen customers, while manual payment still works
+a CO ~Approve Stripe, fees, methods and start date
+b LP ~Review Stripe terms and allowed data
+c FN ~Open the DIJINATION account; verify the business
+d FN ~Set payout bank, tax, invoice text, retry rules
+e SA ~Store the keys safely; test mode only
+f SA ~Match plans, prices and customers one to one
+g SY ~Receive Stripe messages and check their signature
+h SA ~Run test cases: pay, fail, refund, dispute
+i FN ~All results equal in both systems? -> j:Yes,k:No
+k SA ~Fix the matching; test again -> h
+j CO ~Two people approve live mode? -> l:Yes,m:No
+m SA ~Stay in test mode; list what is missing -> h
+l SA ~Turn on for one pilot customer
+n FN ~First month correct? -> n2:Yes,p:No
+n2 CO ~Stripe is On; manual payment stays -> o,q
+p SA ~Turn Stripe off; go on by hand -> k
+o FN >P7 Invite more customers
+q SA >F12 Watch keys and messages
+R:Stripe is part of the scope and switched off until DIJINATION turns it on. Manual payment stays available after that.;No patient data ever goes to Stripe: not in names, descriptions, notes or files.;Stripe collects DIJINATION's own fees from practices. Patient payments are not included.;Card and bank details are typed on Stripe's page, never in DijiAccess.
+N:Finance, Super Admins and Legal at each switch
+D:Approval, key reference, price matching, test results, switch history
+W:Payment settings;Test results;Stripe switch
+I:Decision by the business and Legal;Clean customer, plan and invoice records;Finance person who owns the Stripe account
+V:Test and live keys kept apart;Each DijiAccess customer has at most one Stripe customer;Each plan version has its own Stripe price;More than one owner on the Stripe account, all with MFA
+X:Stripe asks for more business papers => Finance answers, manual payment goes on;Price differs in the two systems => Stop, DijiAccess plan version is the reference;A key is exposed => Replace it at once and open an incident (F6);Stripe is down => Show "try later" and keep the bank transfer option
+C:Stripe: Off → Test → Pilot → On;On → Off, with manual payment still working
++b Stripe is reported not to sign BAAs, which is why no patient data may reach it. Legal confirms.
++d Decide what happens after the last retry: DijiAccess starts grace. Stripe must not cancel by itself.
++g Messages can arrive twice or late. Each one is applied once.
+
+@P7|Move a customer to Stripe payments|Y|FGM-09|SUB-BR-03
+G:Later, when Stripe is approved
+T:Stripe is on and a customer wants to pay online|The customer pays through Stripe with no gap and no double charge
+a FN ~Choose the customer; check open invoices
+b BC ~Pay online: once, or automatically? -> c:Automatic,d:Each invoice
+d SY ~Put a pay link on each invoice -> j
+c SY ~Send a private link to Stripe's page
+e BC ~Add card or bank account; accept automatic payment
+f TR ~Method confirmed? -> g:Yes,h:No
+h SY ~Ask for another method; keep manual -> e
+g SY ~Save the Stripe reference and last four digits only
+i FN ~Start at the next period, not in the middle -> j
+j FN ~Same period already paid by hand? -> k:Yes,l:No
+k FN ~Move the start to the period after -> l
+l SY ~Method is Stripe; both sides are told -> m,n
+m FN >P8 Collect the next invoice
+n BC ~Later: change or remove the method -> e
+R:The customer chooses. Automatic payment needs their clear consent, with date and wording kept.;One invoice is paid one way only.;Contract, plan and dates do not change because the payment method changes.
+N:Billing contact and owner on start and on every change of method
+D:Payment method reference, consent, start period, change history
+W:Choose how to pay;Payment method;Start date
+I:Stripe switched on (P6);Billing profile (P1);No open dispute
+V:Person who adds the method is the billing contact or owner;Start date is the first day of a period;Consent text version is kept
+X:Bank account needs small test deposits => Keep manual until confirmed, remind the customer;Billing contact is not allowed to accept => Ask the owner;Customer pays by hand anyway => Match it first, then stop the automatic charge for that invoice;Customer wants to return to manual => Allow from the next period
+C:Payment method: Manual → Setting up → Stripe;Stripe → Manual from the next period
+
+@P8|Collect an invoice through Stripe|Y|FGM-11|SUB-BR-05, 09
+G:Later, when Stripe is approved
+T:An invoice for a Stripe customer is approved|The invoice is paid and access continues, or a failure is handled
+a SY ~Send the approved invoice to Stripe once
+b TR ~Charge the saved method, or wait for the pay link
+c TR ~Result? -> d:Paid,e:Bank still working,f:Needs approval,g:Failed
+f BC ~Approve the payment with the bank -> c
+e SY ~Show Pending; do not call it paid -> c
+d SY ~Check signature, amount and customer
+h SY ~Seen this message before? -> i:Yes,j:No
+i SY ~Ignore it; keep the log |
+j SY ~Matches one open invoice? -> k:Yes,l:No
+l FN ~Hold; find the right invoice -> k
+k SY ~Invoice is Paid; send the receipt
+g FN >P9 Failed payment
+m FN >P11 Match at month end
+n SA >A14 First payment: open set-up
+o FN >P10 Refund or chargeback later
+R:Only Stripe's confirmed message marks an invoice as paid. The customer's browser page does not.;A bank debit can fail days after it looked fine, so it stays Pending until confirmed.;DijiAccess decides access. Stripe reports money.
+N:Billing contact on receipt; finance on anything unmatched
+D:Stripe invoice reference, payment result, message log, receipt
+W:Invoice with pay link;Payment pending;Message log
+I:Approved invoice (P2);Stripe method or pay link (P7)
+V:Same amount, currency and customer in both systems;One Stripe invoice for each DijiAccess invoice;Description holds plan and period only
+X:Message never arrives => Ask Stripe for the open invoices every day and fill the gap;Message arrives before our own save => Keep it, try again after a minute;Customer clicks pay twice => The same invoice cannot be paid twice;Amount changed after sending => Cancel in Stripe, send a new one;Stripe is not reachable => Queue the invoice, try again, keep the due date fair
+C:Payment: Sent → Pending → Paid;Pending → Failed;Invoice: Sent → Paid
++a A repeated send must not create a second invoice.
++h Stripe repeats a message for up to three days if we do not answer.
+
+@P9|A Stripe payment fails|Y|FGM-11|SUB-BR-09
+G:Later, when Stripe is approved
+T:Stripe reports a failed payment|The payment is recovered, or the account enters grace the normal way
+a SY ~Record the failure and its reason
+b SY ~First payment of a new customer? -> c:Yes,d:No
+c OB ~Tell customer; set-up waits for payment -> f
+d SY ~Service continues; mark as past due
+e SY ~What kind? -> f:Method problem,g:Not enough money,h:Bank approval
+f SY ~Send a private link to add a new method -> i
+g TR ~Try again on the planned days -> i
+h SY ~Send the link to approve the payment -> i
+i SY ~Paid now? -> j:Yes,k:No
+j SY ~Clear the flag; send the receipt
+j2 FN >P11 Match at month end
+k FN ~All tries used? -> l:Yes,g:No
+l FN ~Offer bank transfer; call the owner
+m BC ~Paid another way? -> n:Yes,o:No
+n FN >P3 Record by hand
+o FN >B8 Start grace
+R:A failed payment never stops patient calls by itself. Grace and suspension follow the same steps as manual payment.;The message to the customer never shows full card or bank details.
+N:Billing contact at once; owner after the second failure; account owner at the last try
+D:Failure reason, tries, messages, recovery result
+W:Update payment method;Past due banner for administrators;Recovery list
+I:Failure message from Stripe;Billing contact;Retry rules (P6)
+V:Reason kept as a simple group, not the raw bank text;Link expires and works once
+X:Card expired => Ask for a new card 30 days before it ends;Bank says the card is stolen => Do not try again, ask for a new method;Customer paid by transfer during retries => Stop the retries first, then record the transfer;First payment fails and the customer goes silent => Set-up stalls path (A17);Failure caused by our own error => Apologise, no late fee, no past due mark
+C:Invoice: Sent → Payment failed → Paid;Payment failed → Overdue → Grace
+
+@P10|Stripe refund or chargeback|Y|FGM-11|SUB-BR-09
+G:Later, when Stripe is approved
+T:A refund is approved, or a customer's bank takes money back|Both systems show the same balance and the reason is known
+a FN ~Refund or chargeback? -> b:Refund,c:Chargeback
+b FN ~Approved in P4? -> d:Yes,e:No
+e FN >P4 Get approval first
+d TR ~Return the money to the same method
+f TR ~Refund succeeded? -> g:Yes,h:No
+h FN ~Pay back by bank after checking details -> g
+g SY ~Credit note and refund linked; receipt sent
+g2 FN >P11 Match at month end
+c SY ~Freeze the amount; alert finance at once
+i SR ~Call the customer; find the reason
+j BC ~Withdraws it? -> k:Yes,l:No
+k FN ~Get written proof for the bank -> l
+l FN ~Answer the bank? -> m:Yes,n:Accept
+m FN ~Send contract, invoice and usage counts in time
+o TR ~Bank decides for us? -> p:Yes,n:No
+p SY ~Money returned; invoice stays Paid -> g2
+n FN ~Reverse the payment; invoice is open again
+q FN >P5 Settle the complaint
+R:Proof for the bank holds no patient data, only contract, dates and counts.;A chargeback does not suspend a tenant by itself.;Never refund while a chargeback is open, or the money can leave twice.
+N:Finance and account owner at once; owner in writing
+D:Refund, chargeback case, deadline, proof, result
+W:Refund in Stripe;Chargeback case;Proof pack
+I:Paid Stripe invoice;Approval or bank message
+V:Refund total is not more than what was paid;Answer date from the bank is in the calendar
+X:Customer did not know our name on the card statement => Use a clear statement name, ask them to withdraw;Deadline is missed => The case is lost, continue as a normal dispute;Part of the invoice was already refunded => Answer only for the rest;Several chargebacks from one customer => Move them to bank transfer in advance
+C:Payment: Paid → Refunded;Paid → Chargeback open → Won or Lost
+
+@P11|Match payments and close the month|Y|FGM-10, FGM-11|SUB-BR-05, 07; TEN-ADM-06
+G:Now by hand, Stripe added later
+T:The month ends|Contracts, invoices, payments and the bank agree, and the month is locked
+a FN ~List invoices, payments, credits and refunds
+b FN ~Every active customer invoiced? -> c:Yes,d:No
+d FN >P2 Send what is missing
+c FN ~Compare payments with the bank statement
+e FN ~Stripe on? -> f:Yes,g:No
+f FN ~Compare Stripe payouts, fees and payments -> g
+g FN ~Any difference? -> h:Yes,i:No
+h FN ~Find the cause; correct with a new entry -> c
+i FN ~Review unpaid by age and unapplied money
+j FN ~Second person approves? -> k:Yes,h:No
+k SY ~Lock the month; export to accounting
+l FN >B8 Start grace for overdue accounts
+m SA >J10 Show the totals to management
+n CO >P6 Ready to turn on Stripe
+R:A locked month is never changed. Corrections go into the open month.;Billing totals never include patient information.;Every active tenant has a contract, a plan and an invoice, or a written reason why not.
+N:Finance, commercial lead; account owners with their unpaid list
+D:Month close, differences, unpaid by age, export file
+W:Month close;Differences;Unpaid by age;Export
+I:Bank statement;Closed usage period (B6);Stripe payout report, when on
+V:Opening balance plus changes equals closing balance;Each payout from Stripe equals payments minus fees and refunds
+X:Tenant is live but was never billed => Bill from the contract date, talk to the customer first;Tenant was closed but still billed => Credit it, fix the closing step (C4);Stripe pays several invoices in one sum => Use its payout report to split them;Wrong entry found next month => Correct it in the open month with a link to the old one
+C:Month: Open → In review → Locked
+
+
 #C|Tenant life cycle and closure
 @C1|Suspend a tenant|Y|FGM-11|ONB-RC-05; TEN-ON-06; TEN-DEL-07
 T:Grace ends, abuse is confirmed, or a security risk appears|Access is limited and every patient obligation has an owner
@@ -747,7 +1458,7 @@ C:Active → Suspended;Subscription: Active or Grace → Suspended
 
 @C2|Continuity while suspended|Y|FGM-11|TEN-ON-06; TEN-CX-07; TEN-COM-05
 T:A tenant is suspended|Patients still reach someone until the tenant is reactivated or closed
-a SY Apply the approved continuity rules
+a SY ~Apply the approved continuity rules
 b SY Patient calls or texts? -> c:Call,d:Text
 c SY ~Route to the practice's backup number or voicemail
 d SY ~Send approved notice with another contact route
@@ -819,7 +1530,9 @@ o CU Changed their mind before the end date? -> g:Yes,m:No
 n SY Status is Cancelled; restrict access on schedule
 p SA >C5 Export the data
 q SA >C6 Disconnect services
-n2 SY Start the exit checklist -> p,q
+q2 FN >P2 Send the final invoice
+q3 FN >P4 Credit what was paid ahead
+n2 SY Start the exit checklist -> p,q,q2,q3
 R:Cancelled does not mean deleted. Data stays until deletion is approved.;Patients must be told how to reach the practice (TEN-ON-07).
 N:Owner at each step; staff and VoIP team before the last service day
 D:Cancellation, exit plan, handover contact, approval
@@ -899,7 +1612,7 @@ b SY Cancelled, exported, disconnected? -> c:Yes,d:No
 d SA Show what is missing; stop |
 c LP Legal hold or contract duty? -> e:Yes,f:No
 e LP >F4 Hold those records
-f LP Retention period finished? -> g:Yes,h:No
+f LP ~Retention period finished? -> g:Yes,h:No
 h SY Keep locked; schedule the deletion date -> f
 g SA Two approvals: Super Admin and Legal? -> i:Yes,d:No
 i SY ~Start recovery window; notify the owner
@@ -1013,7 +1726,7 @@ C:Plan: Draft → Tested → Approved → Run → Verified
 @D1|Add a practice|Y|FGM-16|TEN-ON-05; TEN-CX-02
 T:A tenant opens or buys a practice|The practice is live with its own numbers, staff and data scope
 a TA Request practice: legal entity, address, start date
-b LP Belongs to this tenant? -> b2:Yes,d:No
+b LP ~Belongs to this tenant? -> b2:Yes,d:No
 b2 SA Bought from another DijiAccess customer? -> b3:Yes,c:No
 b3 LP >C10 Plan the transfer
 d SA >A2 Create a separate tenant
@@ -1115,7 +1828,7 @@ a TA Choose the practice and what to change
 b TA Set hours, holidays and after-hours behaviour
 c TA Set missed-call text: ring time, delay, repeat window
 d TA Set recording and transcription choices
-e LP Allowed for this state and call type? -> f:Yes,g:No
+e LP ~Allowed for this state and call type? -> f:Yes,g:No
 g TA Turn recording off, or change the notice -> d
 f TA Write notices, voicemail greeting and templates
 h SY Health details or missing opt-out wording? -> i:Yes,j:No
@@ -1147,7 +1860,7 @@ C:Rules: Draft → In approval → Scheduled → In force → Replaced
 T:A tenant has more than one practice|Staff see exactly the records the approved policy allows
 a TA List practices and shared teams
 b SY Same legal entity? -> c:Yes,d:No
-d LP Lawful reason and agreement to share? -> c:Yes,e:No
+d LP ~Lawful reason and agreement to share? -> c:Yes,e:No
 e SY Keep records separate |
 c TA Choose what is shared and with whom
 f TA ~Shared phone team across practices? -> g:Yes,h:No
@@ -1485,7 +2198,7 @@ C:Executed → Expiring → Superseded;Executed → Expired
 @F3|Retention rules and disposal|Y|FGM-54|RET-BR-01 to 04, 06
 T:A record type needs a rule, or a record reaches its end date|Records are kept, restricted or deleted by an approved rule
 a LP Define rule: record type, start event, period, action
-b LP Approved? -> c:Yes,d:No
+b LP ~Approved? -> c:Yes,d:No
 d SY Keep records; delete nothing automatically |
 c SA Enter version, tenants and start date
 e SY ~Preview how many records are affected
@@ -1835,7 +2548,7 @@ b VT PBX finds tenant, practice and route from number
 c VT Practice open? -> d:Yes,e:No
 e VT Play after-hours message; urgent option
 f PT Urgent? -> g:Yes,h:No
-g VT Call the on-duty contact
+g VT ~Call the on-duty contact
 h VT >G7 Voicemail
 d VT Caller picks an option; join queue
 i SY Free agent with the right skill? -> j:Yes,k:No
@@ -1873,7 +2586,7 @@ f2 AG Give general information only |
 c AG Calling for themselves? -> g:Yes,h:No
 h SY Valid proxy on file? -> g:Yes,i:No
 i AG Take a message; share nothing -> p
-g AG Ask the approved questions
+g AG ~Ask the approved questions
 j AG Verified? -> k:Yes,l:No
 l AG Tries left? -> g:Yes,m:No
 m AG General help only; offer another route |
@@ -1903,7 +2616,7 @@ f AG >I1 Book an appointment
 v AG >F5 Privacy request
 w AG >H4 Release a document
 g AG >J2 Use approved knowledge
-u AG Follow the urgent script
+u AG ~Follow the urgent script
 u2 SU Human takes over at once -> t
 h AG Can solve now? -> i:Yes,j:No
 j AG Transfer or conference
@@ -1986,7 +2699,7 @@ C:Attempt: Planned → Tried → Reached or Not reached;Item: Open → Closed
 T:An inbound call is not answered or drops|The patient is contacted once by text and followed up by a named person
 a SY Call missed, abandoned or dropped
 b SY Create callback item with owner and due time
-c SY Eligible for a text? -> d:Yes,e:No
+c SY ~Eligible for a text? -> d:Yes,e:No
 d SY Opted out, repeat or landline? -> e:Yes,f:No
 f SY Wait the set delay; did they call back? -> g:Yes,h:No
 g SY Mark resolved; send nothing |
@@ -2048,7 +2761,7 @@ g SY Applied in the right practice? -> h:Yes,i:No
 i VT Change the PBX route -> h
 h SU Improved? -> j:Yes,d:No
 j SU Return to the normal plan |
-e SU Allowed to listen in? -> k:Yes,l:No
+e SU ~Allowed to listen in? -> k:Yes,l:No
 k SU Listen, advise or join
 l SU Message the agent or take a transfer -> m
 m SU Note for coaching |
@@ -2107,7 +2820,7 @@ f AG Explain the limit; share nothing -> d
 d AG Ask for relationship and proof
 g AG Can the patient confirm? -> h:Yes,i:No
 h PT Confirms and sets what is allowed -> j
-i LP Legal proof enough? -> j:Yes,k:No
+i LP ~Legal proof enough? -> j:Yes,k:No
 k AG Refuse politely; take a message only |
 j TA Approve actions, start date and end date
 l SY Active for this patient and tenant only
@@ -2265,7 +2978,7 @@ d SY Released, not restricted or withdrawn? -> f:Yes,g:No
 g PV Clinician decides: release? -> f:Yes,h:No
 h AG Say it is not available yet; give next step |
 f SY Is this person allowed to have it? -> i:Yes,h:No
-i AG Which approved route? -> j:Fax,k:In person,l:Other
+i AG ~Which approved route? -> j:Fax,k:In person,l:Other
 j FX >J7 Send by fax
 k AG Hand over; record the identity check -> m
 l LP Privacy lead approves the route? -> m:Yes,n:No
@@ -2293,7 +3006,7 @@ a AG Choose reason, type, provider, practice
 b SY New patient? -> c:Yes,d:No
 c AG Take the details the practice needs -> d,c2
 c2 AG >I10 Create the patient record
-d SY Requirements met? -> e:Yes,f:No
+d SY ~Requirements met? -> e:Yes,f:No
 f AG Save as Requested; say what is missing |
 e EC Return free time
 g SY Remove blocked, on-leave and offered slots
@@ -2322,7 +3035,7 @@ C:Nothing → Requested → Pending;Slot: Free → Held → Booked or Free
 
 @I2|Confirm the booking in eCW|Y|FGM-33|INT-RC-01, 02; PAT-BR-03; AC-RC-05
 T:A slot is chosen, moved or cancelled|eCW and DijiAccess agree, and the patient knows the true status
-a SY Can we write to eCW? -> b:Yes,c:No
+a SY ~Can we write to eCW? -> b:Yes,c:No
 b EC Save the appointment
 d EC Accepted? -> e:Yes,f:Refused,g:No answer
 g SY Check if it was saved before trying again
@@ -2422,7 +3135,7 @@ c AG >I7 Record an opportunity instead
 b AG Save type, provider, practice, dates, times
 d SY Already waiting for the same visit? -> e:Yes,f:No
 e AG Update the entry -> g
-f SY Set priority by approved rules -> g
+f SY ~Set priority by approved rules -> g
 g SY Entry is active
 h SY What happens next? -> i:Slot opens,j:Changes,k:Too long
 i SY >I6 Quick Fill
@@ -2573,7 +3286,7 @@ e AG New to the practice? -> h:Yes,f:No
 h AG Take name, birth date, phone and what is required
 i SY Required details complete? -> j:Yes,k:No
 k AG Save as incomplete; list what is missing -> h
-j SY Can we create patients in eCW? -> l:Yes,m:No
+j SY ~Can we create patients in eCW? -> l:Yes,m:No
 l EC Create the patient; accepted? -> n:Yes,m:No
 m AG Enter by hand in eCW; named owner
 o SY Next sync finds the patient? -> n:Yes,p:No
@@ -2599,7 +3312,7 @@ T:A procedure is needed or out of date|Only an approved version guides staff and
 a SO Write, or upload sources for an AI draft
 b SY AI drafts and marks its sources
 c SO Edit; submit to a named reviewer
-d SU Approved? -> e:Yes,f:No
+d SU ~Approved? -> e:Yes,f:No
 f SO Change as asked -> c
 e SO Set effective date and practices
 g SY Publish; replace old version in search and AI
@@ -2654,7 +3367,7 @@ b QA Set criteria, weights, auto-fail, sample size
 c SY Weights valid? -> d:Yes,b:No
 d QA Score sample calls by hand and by AI
 e QA Close enough? -> f:Yes,b:No
-f SU Approved for staff use? -> g:Yes,b:No
+f SU ~Approved for staff use? -> g:Yes,b:No
 g SY Publish from a date; old calls keep old rules
 h ST Staff are told what is measured
 i SY >J4 Start reviews
@@ -2923,11 +3636,57 @@ X:Upload stops half way => Continue or start again, no half files;Two people upl
 C:Uploading → Checked → Available;Available → Replaced → Restored;Available → Deleted by the rule
 +c The file cannot be opened until the check is done.
 +g Show who saved the present version and when.
-</script><script>const S5=[{"t": "Lead status model", "out": "One status answers: where is this enquiry, and who acts next?", "ns": [{"i": "n", "r": 0, "c": 0, "k": "e", "s": "D", "t": "New: enquiry received"}, {"i": "c", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Contacted: owner spoke to them"}, {"i": "q", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Qualified: fits supported customers"}, {"i": "o", "r": 0, "c": 3, "k": "p", "s": "D", "t": "Offer Discussed: plan and terms"}, {"i": "v", "r": 0, "c": 4, "k": "e", "s": "D", "t": "Converted: linked to one draft tenant"}, {"i": "x", "r": 1, "c": 2, "k": "e", "s": "D", "t": "Closed: reason recorded"}], "ed": [{"a": "n", "b": "c", "m": ["R", "L"], "l": "Contact made", "two": false}, {"a": "c", "b": "q", "m": ["R", "L"], "l": "Needs confirmed", "two": false}, {"a": "q", "b": "o", "m": ["R", "L"], "l": "Plan discussed", "two": false}, {"a": "o", "b": "v", "m": ["R", "L"], "l": "Offer accepted", "two": false}, {"a": "q", "b": "x", "m": ["B", "T"], "l": "Close / reopen", "two": true}, {"a": "c", "b": "x", "m": ["B", "L"], "l": "Not a fit", "two": false}, {"a": "o", "b": "x", "m": ["B", "R"], "l": "Declined", "two": false}], "lanes": [["Main path", 0, 1], ["Closed", 1, 1]], "nc": 5, "nr": 2}, {"t": "Tenant status model", "out": "One status answers: may this customer use the platform at all?", "ns": [{"i": "dr", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Draft: record exists, nothing enabled"}, {"i": "on", "r": 0, "c": 1, "k": "p", "s": "S", "t": "Onboarding: checklist in progress"}, {"i": "tr", "r": 1, "c": 2, "k": "p", "s": "D", "t": "Trial: demo data only, has expiry date"}, {"i": "ac", "r": 0, "c": 3, "k": "p", "s": "D", "t": "Active: approved services on"}, {"i": "su", "r": 1, "c": 3, "k": "p", "s": "D", "t": "Suspended: staff blocked, patient duties kept"}, {"i": "ca", "r": 2, "c": 3, "k": "p", "s": "D", "t": "Cancelled: offboarding runs"}, {"i": "ar", "r": 2, "c": 5, "k": "e", "s": "D", "t": "Archived: access closed, evidence kept"}, {"i": "ex", "r": 2, "c": 2, "k": "e", "s": "S", "t": "Expired: trial not converted"}, {"i": "dp", "r": 2, "c": 4, "k": "p", "s": "S", "t": "Deletion pending: locked, recovery window"}], "ed": [{"a": "su", "b": "ca", "m": ["B", "T"], "l": "Not resolved", "two": false}, {"a": "tr", "b": "ex", "m": ["B", "T"], "l": "Expiry date", "two": false}, {"a": "tr", "b": "ac", "m": ["R", "L"], "l": "Converted", "two": false}, {"a": "dr", "b": "tr", "m": ["B", "L"], "l": "Trial approved", "two": false}, {"a": "dr", "b": "on", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "on", "b": "ac", "m": ["R", "L"], "l": "Owner accepts, operator approves", "two": false}, {"a": "ac", "b": "su", "m": ["B", "T"], "l": "Suspend / reactivate", "two": true}, {"a": "ca", "b": "dp", "m": ["R", "L"], "l": "Approved", "two": false}, {"a": "dp", "b": "ar", "m": ["R", "L"], "l": "Data deleted", "two": false}, {"a": "dp", "b": "ca", "m": ["B", "B"], "l": "Restored in time", "two": false, "bk": true}], "lanes": [["Main path", 0, 1], ["Interruptions", 1, 1], ["Exit", 2, 1]], "nc": 6, "nr": 3}, {"t": "Subscription status model", "out": "One status answers: what is this customer entitled to, and until when?", "ns": [{"i": "sc", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Scheduled: starts on effective date"}, {"i": "tr", "r": 1, "c": 1, "k": "p", "s": "D", "t": "Trial: limited entitlements"}, {"i": "ac", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Active: entitlements enforced"}, {"i": "ch", "r": 0, "c": 4, "k": "p", "s": "S", "t": "Change scheduled: upgrade or downgrade"}, {"i": "gr", "r": 1, "c": 3, "k": "p", "s": "O", "t": "Grace: overdue, service continues"}, {"i": "su", "r": 1, "c": 4, "k": "p", "s": "D", "t": "Suspended: entitlements paused"}, {"i": "cp", "r": 2, "c": 2, "k": "p", "s": "S", "t": "Cancel scheduled: runs to end of term"}, {"i": "ca", "r": 2, "c": 4, "k": "e", "s": "D", "t": "Cancelled: hands over to offboarding"}], "ed": [{"a": "ac", "b": "cp", "m": ["B", "T"], "l": "Cancellation approved", "two": false}, {"a": "tr", "b": "ac", "m": ["R", "L"], "l": "Converted", "two": false}, {"a": "ac", "b": "gr", "m": ["R", "T"], "l": "Overdue or term lapsed", "two": false}, {"a": "su", "b": "ca", "m": ["B", "T"], "l": "Not resolved", "two": false}, {"a": "ac", "b": "ch", "m": ["T", "T"], "l": "Change approved / applied", "two": true}, {"a": "sc", "b": "ac", "m": ["R", "L"], "l": "Effective date", "two": false}, {"a": "cp", "b": "ca", "m": ["R", "L"], "l": "Term ends", "two": false}, {"a": "gr", "b": "cp", "m": ["L", "T"], "l": "Customer leaves", "two": false}, {"a": "gr", "b": "su", "m": ["R", "L"], "l": "Grace ends", "two": false}], "lanes": [["Main path", 0, 1], ["Payment or term issues", 1, 1], ["Exit", 2, 1]], "nc": 5, "nr": 3}, {"t": "Practice (location) status model", "out": "One status answers: may this location handle patient calls and messages?", "ns": [{"i": "rq", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Requested"}, {"i": "rv", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Under review: contract, data, numbers"}, {"i": "se", "r": 0, "c": 2, "k": "p", "s": "S", "t": "Setup: hours, numbers, eCW, staff"}, {"i": "li", "r": 0, "c": 4, "k": "p", "s": "S", "t": "Live"}, {"i": "rj", "r": 1, "c": 1, "k": "e", "s": "S", "t": "Rejected, or separate tenant needed"}, {"i": "pa", "r": 1, "c": 4, "k": "p", "s": "S", "t": "Paused: calls and offers rerouted"}, {"i": "cl", "r": 1, "c": 5, "k": "e", "s": "S", "t": "Closed: history kept, numbers released"}], "ed": [{"a": "rq", "b": "rv", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "li", "b": "cl", "m": ["R", "T"], "l": "Closure approved", "two": false}, {"a": "pa", "b": "cl", "m": ["R", "L"], "l": "Closure approved", "two": false}, {"a": "li", "b": "pa", "m": ["B", "T"], "l": "Pause / resume", "two": true}, {"a": "se", "b": "li", "m": ["R", "L"], "l": "Location checks pass", "two": false}, {"a": "rv", "b": "rj", "m": ["B", "T"], "l": "Outside contract", "two": false}, {"a": "rv", "b": "se", "m": ["R", "L"], "l": "Approved", "two": false}], "lanes": [["Main path", 0, 1], ["Interruptions and exit", 1, 1]], "nc": 6, "nr": 2}, {"t": "Agreement and BAA status model", "out": "One status answers: may patient data be processed under this agreement? A copy signed outside becomes Executed once Legal verifies it.", "ns": [{"i": "dr", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Draft: from an approved template"}, {"i": "rv", "r": 0, "c": 1, "k": "p", "s": "D", "t": "In Review: internal approval"}, {"i": "ap", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Approved to Send: version locked"}, {"i": "se", "r": 0, "c": 3, "k": "p", "s": "D", "t": "Sent, then Partially Signed"}, {"i": "ex", "r": 0, "c": 4, "k": "p", "s": "D", "t": "Executed: in force"}, {"i": "na", "r": 1, "c": 0, "k": "e", "s": "D", "t": "Not Applicable, with reason"}, {"i": "pv", "r": 1, "c": 1, "k": "p", "s": "D", "t": "Pending Verification: signed outside"}, {"i": "rj", "r": 1, "c": 2, "k": "e", "s": "D", "t": "Rejected: outside copy is wrong"}, {"i": "de", "r": 1, "c": 3, "k": "e", "s": "D", "t": "Declined, Voided or Request Expired"}, {"i": "en", "r": 1, "c": 4, "k": "e", "s": "D", "t": "Superseded, Expired or Terminated"}], "ed": [{"a": "dr", "b": "rv", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "rv", "b": "dr", "m": ["T", "T"], "l": "Returned", "two": false, "bk": true}, {"a": "rv", "b": "ap", "m": ["R", "L"], "l": "Approved", "two": false}, {"a": "ap", "b": "se", "m": ["R", "L"], "l": "Sent", "two": false}, {"a": "se", "b": "ex", "m": ["R", "L"], "l": "All signed", "two": false}, {"a": "se", "b": "de", "m": ["B", "T"], "l": "Not signed", "two": false}, {"a": "ex", "b": "en", "m": ["B", "T"], "l": "Replaced or ended", "two": false}, {"a": "dr", "b": "na", "m": ["B", "T"], "l": "Not needed", "two": false}, {"a": "pv", "b": "rj", "m": ["R", "L"], "l": "Check fails", "two": false}], "lanes": [["Signed in DijiAccess", 0, 1], ["Other outcomes", 1, 1]], "nc": 5, "nr": 2}, {"t": "Appointment status model", "out": "Patients are only told \"confirmed\" when the scheduling record confirms it", "ns": [{"i": "rq", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Requested"}, {"i": "pe", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Pending: slot being checked"}, {"i": "co", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Confirmed: record acknowledged"}, {"i": "px", "r": 1, "c": 1, "k": "p", "s": "D", "t": "Pending external entry: staff must key into eCW"}, {"i": "cm", "r": 0, "c": 4, "k": "e", "s": "D", "t": "Completed"}, {"i": "rs", "r": 1, "c": 2, "k": "p", "s": "D", "t": "Rescheduled: new request opened"}, {"i": "ca", "r": 2, "c": 2, "k": "e", "s": "D", "t": "Cancelled"}, {"i": "ns", "r": 1, "c": 3, "k": "e", "s": "D", "t": "No-show"}], "ed": [{"a": "co", "b": "rs", "m": ["B", "T"], "l": "Change agreed", "two": false}, {"a": "co", "b": "ns", "m": ["R", "L"], "l": "Patient absent", "two": false}, {"a": "pe", "b": "co", "m": ["R", "L"], "l": "eCW acknowledges", "two": false}, {"a": "co", "b": "cm", "m": ["T", "T"], "l": "Visit done", "two": false}, {"a": "px", "b": "ca", "m": ["B", "L"], "l": "Slot lost", "two": false}, {"a": "rq", "b": "pe", "m": ["R", "L"], "l": "Slot chosen", "two": false}, {"a": "px", "b": "co", "m": ["R", "L"], "l": "Entry verified in eCW", "two": false}, {"a": "pe", "b": "px", "m": ["B", "T"], "l": "No write access", "two": false}], "lanes": [["Main path", 0, 1], ["Exceptions", 1, 1], ["Cancelled", 2, 1]], "nc": 5, "nr": 3}, {"t": "Missed-call callback status model", "out": "One status answers: has someone dealt with this missed call?", "ns": [{"i": "o", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Open: owner and due time set"}, {"i": "a", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Attempted: text or call made"}, {"i": "r", "r": 0, "c": 3, "k": "e", "s": "D", "t": "Resolved: outcome recorded"}, {"i": "e", "r": 1, "c": 1, "k": "p", "s": "S", "t": "Escalated: overdue or attempts used"}], "ed": [{"a": "o", "b": "a", "m": ["R", "L"], "l": "First attempt", "two": false}, {"a": "a", "b": "r", "m": ["R", "L"], "l": "Reached", "two": false}, {"a": "o", "b": "e", "m": ["B", "L"], "l": "Overdue", "two": false}, {"a": "a", "b": "e", "m": ["B", "T"], "l": "Attempts used up", "two": false}, {"a": "e", "b": "r", "m": ["R", "B"], "l": "Supervisor decides", "two": false}], "lanes": [["Main path", 0, 1], ["Escalation", 1, 1]], "nc": 4, "nr": 2}, {"t": "Waitlist and slot offer status model", "out": "One status answers: is this patient still waiting, and does an offer block the slot?", "ns": [{"i": "a", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Active: waiting with consent"}, {"i": "f", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Offered: one slot, timer running"}, {"i": "k", "r": 0, "c": 2, "k": "p", "s": "S", "t": "Locked: patient said yes, eCW checked"}, {"i": "b", "r": 0, "c": 3, "k": "e", "s": "D", "t": "Booked: leaves the Waitlist"}, {"i": "p", "r": 1, "c": 0, "k": "p", "s": "S", "t": "Paused at the patient’s request"}, {"i": "c", "r": 1, "c": 3, "k": "e", "s": "S", "t": "Closed: no longer wants to wait"}], "ed": [{"a": "a", "b": "f", "m": ["R", "L"], "l": "Match found", "two": false}, {"a": "f", "b": "a", "m": ["T", "T"], "l": "Declined or expired", "two": false, "bk": true}, {"a": "f", "b": "k", "m": ["R", "L"], "l": "Accepted", "two": false}, {"a": "k", "b": "b", "m": ["R", "L"], "l": "eCW confirms", "two": false}, {"a": "a", "b": "p", "m": ["B", "T"], "l": "Pause / resume", "two": true}, {"a": "p", "b": "c", "m": ["R", "L"], "l": "Ends waiting", "two": false}], "lanes": [["Main path", 0, 1], ["Pause and exit", 1, 1]], "nc": 4, "nr": 2}, {"t": "SOP status model", "out": "One status answers: may staff and the AI rely on this procedure?", "ns": [{"i": "d", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Draft"}, {"i": "r", "r": 0, "c": 1, "k": "p", "s": "D", "t": "In Review: named reviewer"}, {"i": "a", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Approved: waiting for start date"}, {"i": "p", "r": 0, "c": 3, "k": "p", "s": "D", "t": "Published: staff and AI use it"}, {"i": "s", "r": 0, "c": 4, "k": "e", "s": "D", "t": "Superseded: history only"}, {"i": "w", "r": 1, "c": 3, "k": "e", "s": "S", "t": "Withdrawn: unsafe, removed at once"}], "ed": [{"a": "d", "b": "r", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "r", "b": "d", "m": ["T", "T"], "l": "Changes asked", "two": false, "bk": true}, {"a": "r", "b": "a", "m": ["R", "L"], "l": "Approved", "two": false}, {"a": "a", "b": "p", "m": ["R", "L"], "l": "Start date", "two": false}, {"a": "p", "b": "s", "m": ["R", "L"], "l": "New version", "two": false}, {"a": "p", "b": "w", "m": ["B", "T"], "l": "Unsafe", "two": false}], "lanes": [["Main path", 0, 1], ["Withdrawn", 1, 1]], "nc": 5, "nr": 2}];const JR=[["From website visitor to live customer", "A visitor becomes a lead, signs, and goes live. Patient calls and texts stay off until the last step.", "A0 A1 A2 A3 A11 B2 A4 E9 A5 A8 A10"], ["Set-up tracks that run side by side", "These start from the onboarding checklist and must all report back before go-live.", "A5 A6 A7 D4 D5 E6 E3 A8"], ["A patient calls and books", "The call is answered, the person is verified, and nothing is called confirmed before eCW has it.", "G0 G1 G2 I10 G3 I1 I2 H2 I9"], ["A call is missed and recovered", "One text, one named owner, one recorded outcome.", "G1 G6 H1 G2 I1 I2"], ["A cancelled slot is filled again", "The slot is offered to one waiting patient at a time.", "I4 I6 I2 H2 I9"], ["A fax becomes finished work", "A person verifies the fax before any team relies on it.", "J6 J8 J7"], ["A call improves quality", "The call is reviewed, the agent can dispute, and coaching closes the gap.", "G4 G11 J4 J5 J9"], ["A knowledge gap becomes a new SOP", "A question without an approved answer leads to a reviewed procedure.", "G3 J2 J1"], ["Late payment to closure", "Each stage can still return to Active until deletion is approved.", "B8 C1 C2 C4 C5 C6 C7 C8"], ["A staff member joins, moves and leaves", "Access always follows the current role and practice.", "E3 E1 G0 E4 E5"], ["Something goes wrong", "Find it, limit it, recover, and prove what happened.", "F12 F7 F13 F6 F8"]];
-const LN={WV:'Website visitor',PT:'Patient',CG:'Proxy or caregiver',SG:'Agreement signatory',CU:'Customer (tenant owner)',ST:'Staff member',AG:'Agent / front office',FX:'Fax staff',TM:'Assigned team',PV:'Clinician / provider',QA:'QA reviewer',SO:'SOP owner',SU:'Supervisor',TA:'Tenant admin',SA:'DIJINATION Super Admin',CO:'DIJINATION commercial',LP:'Legal / Privacy',SP:'Provider support',SE:'Provider security',VT:'DijiAccess VoIP team',MB:'Mobile app',SY:'DijiAccess system',EC:'eClinicalWorks'};
+</script><script>
+const AL={A0:'L1',A1:'L4'};
+const LC=[
+['Lead','New, Contacted, Qualified','Someone asks about DijiAccess. Sales finds out if the need is real.','Practice is supported, a decision maker is known, and there is a date to start','Nothing','Nothing','Sales','L1 L2 L3 L4'],
+['Opportunity: Discovery and Evaluation','Discovery, Evaluation','Needs are written down, a demo is shown, security questions are answered. A trial is possible with fictional patients.','Decision maker confirms the fit','NDA, only if confidential papers are shared. Trial terms, if there is a trial','Nothing','Sales','L5 A9 L10'],
+['Opportunity: Proposal and Negotiation','Proposal, Negotiation','A numbered offer with plan, seats, practices, price and term. Contract drafts are shown early.','An authorised person accepts in writing','Nothing yet. An accepted offer is not a contract','Price, billing cycle and payment terms are agreed','Sales, Legal','L6 L7 L9'],
+['Contracting','Opportunity: Contracting. Customer: Contracting. Tenant: Draft','The offer becomes one customer and one draft tenant. Nothing is switched on. Contracts go out for signature.','Order form and services agreement are signed by both sides','Order form, services agreement and BAA, in one signing pack','Billing details are collected','Super Admin, Legal','L8 A2 A13 A3 A11 P1'],
+['Signed customer','Opportunity: Won. Customer: Signed','The contract and payment gate opens set-up. Sales hands over promises, needs and contacts.','First payment has arrived, or finance approved terms. Without the BAA, only set-up without patient data','BAA, if it was not in the first pack','First invoice is sent and paid','Finance, onboarding','A14 P2 P3'],
+['Onboarding','Customer: Onboarding. Tenant: Onboarding','Kickoff, workspace, first sign-in, numbers, texts, eCW, roles, procedures and training. Patient calls and texts are still off.','Every checklist step is done or marked not applicable','Number transfer letter, text sender registration, eCW access approval','Set-up fee, as agreed','Onboarding manager, customer administrator','A15 B2 A4 E9 A5 A6 A7 A16 A17'],
+['Go-live','Tenant: Active','Real scenarios are tested. The owner accepts, DIJINATION approves, channels are turned on one by one.','First live call and text work','Go-live acceptance by the owner','Billing starts on the date in the contract','Customer owner, Super Admin','A8'],
+['Active customer','Tenant: Active','Early support, 30-day review, usage, upgrades and renewals.','Renewal date, change or cancellation','Amendment for changes. New order form at renewal. BAA is checked at the same time','Regular invoices, extra use, reminders','Account owner, finance','A10 B3 B5 F2 P2 P11'],
+['Late payment or exit','Grace, Suspended, Cancelled, Archived','Notice, grace, then limits. Data is exported, services are disconnected, data is deleted with proof.','Account is settled, or the exit is complete','Cancellation notice. Proof that data was returned or deleted','Overdue steps, final invoice, credit','Finance, Super Admin, Legal','B8 C1 C3 C4 C5 C7'],
+];
+const CT=[
+['NDA','DIJINATION and the buyer','During Discovery, only if confidential papers are shared','Before the first confidential paper is sent','Authorised person on each side','Sharing confidential papers','L5'],
+['Trial terms','DIJINATION and the buyer','Before a trial starts','Before the trial workspace is opened','Buyer with authority','The trial. Real patient data stays blocked in every trial','A9'],
+['Order form: plan, price, term','DIJINATION and the customer','Right after the offer is accepted','Before set-up starts','Customer signatory, then DIJINATION','Set-up, first invoice, status Won','A13 A3 A11'],
+['Services agreement','DIJINATION and the customer','In the same signing pack as the order form','Before set-up starts','Customer signatory, then DIJINATION','Set-up, first invoice, status Won','A13 A3 A11'],
+['Business associate agreement (BAA)','DIJINATION and the healthcare organisation','In the same signing pack. It may follow later, with a cost: patient services wait','Before any real patient data enters: eCW connection, live calls, texts, fax, recordings, AI, or support that can see patient data','Customer signatory with authority for every legal entity covered, then DIJINATION','Everything that touches patient data. Plain set-up may go on','A13 A3 A11 A14'],
+['Vendor BAA','DIJINATION and each vendor: hosting, phone, SMS, fax, AI','Before the vendor is approved. Not a customer task','Before that service is turned on for any customer','DIJINATION and the vendor','That service, for every tenant that would use it','F1 F2'],
+['Automatic payment consent','The customer, given on Stripe’s page','Later, only when a customer chooses to pay through Stripe','Before the first automatic charge','Billing contact or owner','Automatic payment. Bank transfer still works','P7'],
+['Number transfer letter','The customer and its current phone company','Early in onboarding, because carriers need time','Before the transfer request','Person named on the phone account','Moving existing numbers','A6'],
+['Text sender registration','The customer’s business details, sent to the phone carriers','Early in onboarding','Before the first text','Customer administrator confirms the details','All patient texts. Calls can go live first','A6'],
+['eCW access approval','The customer, and eClinicalWorks where it asks for it','During onboarding, after the BAA','Before the connection is made','Customer owner or administrator','Patient lookup, schedules and booking','A7'],
+['Go-live acceptance','DIJINATION and the customer','After the tests pass','Before patient channels are turned on','Customer owner','Going live','A8'],
+['Amendment or change order','DIJINATION and the customer','When practices, modules, price or legal entity change','Before the change starts','Customer signatory, then DIJINATION','Only the change. The current service goes on','A12 A13 B3'],
+['Renewal order form','DIJINATION and the customer','Start 90 days before the end','Before the term ends','Customer signatory, then DIJINATION','The new term. The BAA end date is checked at the same time','B5 F2'],
+['Closing papers','DIJINATION and the customer','When the service ends','Notice as the contract says. Data return and deletion proof after the export','Customer owner, DIJINATION Legal','Deletion of data, final account','C4 C5 C7'],
+];
+const PN=[
+['Set up billing','Finance records billing contact, terms and purchase order','Customer adds a card or bank account on Stripe’s own page','P1 P7'],
+['Send an invoice','DijiAccess creates it, finance approves, customer gets a link and PDF','Same invoice, with a pay button or automatic charge','P2 P8'],
+['Pay','Bank transfer or check, outside the platform','Card or bank debit through Stripe','P3 P8'],
+['Know that it is paid','Finance sees the money in the bank, a second person confirms','Stripe’s confirmed message marks it as paid','P3 P8'],
+['Payment does not arrive','Reminder, then overdue, then grace','Stripe tries again, then the same overdue and grace steps','B8 P9'],
+['Refund','Approved by a second person, paid back by bank','Approved the same way, returned to the same card or account','P4 P10'],
+['Dispute','Customer objects to a line, finance shows the proof','The same, plus chargebacks through the bank','P5 P10'],
+['Month end','Invoices compared with the bank statement','Stripe payouts and fees are compared as well','P11'],
+['Suspend for non-payment','Never automatic. Two people decide after grace','The same. Stripe never switches a customer off','B8 C1'],
+];
+const fl=s=>s.split(' ').map(i=>`<a href="#${i}" title="${esc(by[i].t)}">${i}</a>`).join(', ');
+const tb=(h,r,n)=>`<div class="wrap"><table class="st pg" style="--mw:${n}px"><thead><tr>${h.slice(0,-1).map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${r.map(c=>`<tr>${c.map((x,i)=>i==c.length-1?'':i==0?`<td><b>${esc(x)}</b><div class="fl">${fl(c[c.length-1])}</div></td>`:`<td data-h="${h[i]}">${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const PX={lifecycle(){M.innerHTML=`<h2 class="t">From lead to customer</h2><p>One row for each stage. A record moves on only when the "Moves on when" column is true. Select a flow number to see every step.</p><ul><li><b>Lead</b> means interest.</li><li><b>Opportunity</b> means a confirmed need with a decision maker and a date.</li><li><b>Customer</b> means the offer was accepted. The deal is Won when the order form and services agreement are signed.</li></ul>`+tb(['Stage','Status','What happens','Moves on when','Signed here','Money','Who leads','Flows'],LC,960)+`<p class="mut">The stages between lead and tenant, and the payment gate before set-up, are suggestions to approve.</p>`;},
+contracts(){M.innerHTML=`<h2 class="t">Contracts and signing</h2><p>What gets signed, when, by whom, and what stays off until it is done.</p><ul><li><b>Best time for the BAA:</b> in the same signing pack as the order form and services agreement.</li><li><b>Latest time for the BAA:</b> before the first real patient detail reaches DijiAccess, including tests and the first eCW import.</li></ul>`+tb(['Paper','Between','Normal time to sign','Latest time','Who signs','Stays off until signed','Flows'],CT,900)+`<p class="mut">Legal decides which papers apply to each customer and approves all wording. The BAA rule follows <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html" rel="noopener">HHS guidance on cloud services</a>.</p>`;},
+payments(){M.innerHTML=`<h2 class="t">Payments: now and later</h2><p>Customers pay by bank transfer or check today. Stripe is part of the scope and stays switched off until DIJINATION turns it on. Contracts, invoices, due dates and grace work the same way in both.</p>`+tb(['Step','Now, by hand','Later, with Stripe','Flows'],PN,680)+`<h3>Rules for both</h3><ul><li>DijiAccess never stores card or bank account numbers.</li><li>No patient data goes on an invoice or to Stripe.</li><li>These payments are DIJINATION’s fees from practices. Patient payments are not included.</li><li>A customer can stay on manual payment after Stripe is on.</li></ul>`;},
+whatif(){const A=F.flatMap(f=>f.X.map(x=>[...x.split(' => '),f]));M.innerHTML=`<h2 class="t">What if: small scenarios</h2><p>${A.length} small cases and what to do in each one. Search by word, or choose an area.</p><div class="bar"><label>Search <input id="wq" type="search" placeholder="For example: BAA, bounced, duplicate" style="padding:7px 10px;font:inherit;border:1px solid var(--line);border-radius:6px;min-width:min(290px,70vw)"></label><label>Area <select id="wa"><option value="">All areas</option>${DOM.map(d=>`<option value="${d[0]}">${esc(d[1])}</option>`).join('')}</select></label></div><p class="mut" id="wn" aria-live="polite"></p><div class="wrap"><table class="st wf"><thead><tr><th>What happens</th><th>What to do</th><th>Flow</th></tr></thead><tbody></tbody></table></div>`;const q=document.getElementById('wq'),a=document.getElementById('wa'),d=()=>{const k=q.value.trim().toLowerCase(),r=A.filter(x=>(!a.value||x[2].id[0]==a.value)&&(!k||(x[0]+' '+x[1]+' '+x[2].t).toLowerCase().includes(k)));document.getElementById('wn').textContent=r.length?r.length+' shown':'No case matches. Try another word or choose all areas.';M.querySelector('tbody').innerHTML=r.map(x=>`<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td><td><a href="#${x[2].id}">${x[2].id} ${esc(x[2].t)}</a></td></tr>`).join('');};q.oninput=a.onchange=d;d();}};
+const S5=[{"t": "Lead status model", "out": "One status answers: where is this enquiry, and who acts next?", "ns": [{"i": "n", "r": 0, "c": 0, "k": "e", "s": "D", "t": "New: enquiry received"}, {"i": "c", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Contacted: we spoke to them"}, {"i": "q", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Qualified: real need, supported customer"}, {"i": "v", "r": 0, "c": 3, "k": "e", "s": "S", "t": "Converted: linked to one opportunity"}, {"i": "r", "r": 1, "c": 1, "k": "p", "s": "S", "t": "Resting: return date set"}, {"i": "x", "r": 1, "c": 2, "k": "e", "s": "D", "t": "Closed: reason recorded"}], "ed": [{"a": "n", "b": "c", "m": ["R", "L"], "l": "Reached", "two": false}, {"a": "c", "b": "q", "m": ["R", "L"], "l": "Needs confirmed", "two": false}, {"a": "q", "b": "v", "m": ["R", "L"], "l": "Opportunity opened", "two": false}, {"a": "c", "b": "r", "m": ["B", "T"], "l": "Later / back", "two": true}, {"a": "q", "b": "x", "m": ["B", "T"], "l": "Close / reopen", "two": true}, {"a": "r", "b": "x", "m": ["R", "L"], "l": "No interest", "two": false}], "lanes": [["Main path", 0, 1], ["Waiting or closed", 1, 1]], "nc": 4, "nr": 2}, {"t": "Sales opportunity status model", "out": "One status answers: how far is this deal, and what must happen before the next stage? Any open stage can go on hold or be lost.", "ns": [{"i": "d", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Discovery: needs and people"}, {"i": "e", "r": 0, "c": 1, "k": "p", "s": "S", "t": "Evaluation: demo, trial, security"}, {"i": "p", "r": 0, "c": 2, "k": "p", "s": "S", "t": "Proposal: price and terms sent"}, {"i": "n", "r": 0, "c": 3, "k": "p", "s": "S", "t": "Negotiation: changes discussed"}, {"i": "c", "r": 0, "c": 4, "k": "p", "s": "S", "t": "Contracting: offer accepted, papers out"}, {"i": "w", "r": 0, "c": 5, "k": "e", "s": "S", "t": "Won: order form and services agreement signed"}, {"i": "h", "r": 1, "c": 2, "k": "p", "s": "S", "t": "On hold: return date set"}, {"i": "l", "r": 1, "c": 3, "k": "e", "s": "S", "t": "Lost: reason recorded"}], "ed": [{"a": "d", "b": "e", "m": ["R", "L"], "l": "Fit confirmed", "two": false}, {"a": "e", "b": "p", "m": ["R", "L"], "l": "Offer approved", "two": false}, {"a": "p", "b": "n", "m": ["R", "L"], "l": "Buyer answers", "two": false}, {"a": "n", "b": "p", "m": ["T", "T"], "l": "New version", "two": false, "bk": true}, {"a": "n", "b": "c", "m": ["R", "L"], "l": "Accepted", "two": false}, {"a": "c", "b": "w", "m": ["R", "L"], "l": "All signed", "two": false}, {"a": "p", "b": "h", "m": ["B", "T"], "l": "Pause / resume", "two": true}, {"a": "n", "b": "l", "m": ["B", "T"], "l": "Declined", "two": false}, {"a": "h", "b": "l", "m": ["R", "L"], "l": "No return", "two": false}], "lanes": [["Main path", 0, 1], ["Paused or lost", 1, 1]], "nc": 6, "nr": 2}, {"t": "Customer life-cycle status model", "out": "One status answers: what is our relationship with this organisation today?", "ns": [{"i": "p", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Prospect: open opportunity"}, {"i": "c", "r": 0, "c": 1, "k": "p", "s": "S", "t": "Contracting: accepted, not signed"}, {"i": "s", "r": 0, "c": 2, "k": "p", "s": "S", "t": "Signed: waiting for the payment gate"}, {"i": "o", "r": 0, "c": 3, "k": "p", "s": "S", "t": "Onboarding: set-up is running"}, {"i": "a", "r": 0, "c": 4, "k": "p", "s": "D", "t": "Active: live with patients"}, {"i": "g", "r": 0, "c": 5, "k": "p", "s": "D", "t": "Grace: payment overdue"}, {"i": "x", "r": 1, "c": 3, "k": "e", "s": "S", "t": "Closed before go-live"}, {"i": "e", "r": 1, "c": 4, "k": "e", "s": "D", "t": "Closed: cancelled and exported"}, {"i": "u", "r": 1, "c": 5, "k": "p", "s": "D", "t": "Suspended"}], "ed": [{"a": "p", "b": "c", "m": ["R", "L"], "l": "Offer accepted", "two": false}, {"a": "c", "b": "s", "m": ["R", "L"], "l": "Signed", "two": false}, {"a": "s", "b": "o", "m": ["R", "L"], "l": "Paid or approved", "two": false}, {"a": "o", "b": "a", "m": ["R", "L"], "l": "Go-live accepted", "two": false}, {"a": "a", "b": "g", "m": ["R", "L"], "l": "Late", "two": false}, {"a": "g", "b": "a", "m": ["T", "T"], "l": "Paid", "two": false, "bk": true}, {"a": "o", "b": "x", "m": ["B", "T"], "l": "Stopped", "two": false}, {"a": "a", "b": "e", "m": ["B", "T"], "l": "Cancelled", "two": false}, {"a": "g", "b": "u", "m": ["B", "T"], "l": "Not solved", "two": false}, {"a": "u", "b": "e", "m": ["L", "R"], "l": "Not solved", "two": false}], "lanes": [["Main path", 0, 1], ["Exit or limit", 1, 1]], "nc": 6, "nr": 2}, {"t": "Tenant status model", "out": "One status answers: may this customer use the platform at all?", "ns": [{"i": "dr", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Draft: record exists, nothing enabled"}, {"i": "on", "r": 0, "c": 1, "k": "p", "s": "S", "t": "Onboarding: checklist in progress"}, {"i": "tr", "r": 1, "c": 2, "k": "p", "s": "D", "t": "Trial: demo data only, has expiry date"}, {"i": "ac", "r": 0, "c": 3, "k": "p", "s": "D", "t": "Active: approved services on"}, {"i": "su", "r": 1, "c": 3, "k": "p", "s": "D", "t": "Suspended: staff blocked, patient duties kept"}, {"i": "ca", "r": 2, "c": 3, "k": "p", "s": "D", "t": "Cancelled: offboarding runs"}, {"i": "ar", "r": 2, "c": 5, "k": "e", "s": "D", "t": "Archived: access closed, evidence kept"}, {"i": "ex", "r": 2, "c": 2, "k": "e", "s": "S", "t": "Expired: trial not converted"}, {"i": "dp", "r": 2, "c": 4, "k": "p", "s": "S", "t": "Deletion pending: locked, recovery window"}], "ed": [{"a": "su", "b": "ca", "m": ["B", "T"], "l": "Not resolved", "two": false}, {"a": "tr", "b": "ex", "m": ["B", "T"], "l": "Expiry date", "two": false}, {"a": "tr", "b": "ac", "m": ["R", "L"], "l": "Converted", "two": false}, {"a": "dr", "b": "tr", "m": ["B", "L"], "l": "Trial approved", "two": false}, {"a": "dr", "b": "on", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "on", "b": "ac", "m": ["R", "L"], "l": "Owner accepts, operator approves", "two": false}, {"a": "ac", "b": "su", "m": ["B", "T"], "l": "Suspend / reactivate", "two": true}, {"a": "ca", "b": "dp", "m": ["R", "L"], "l": "Approved", "two": false}, {"a": "dp", "b": "ar", "m": ["R", "L"], "l": "Data deleted", "two": false}, {"a": "dp", "b": "ca", "m": ["B", "B"], "l": "Restored in time", "two": false, "bk": true}], "lanes": [["Main path", 0, 1], ["Interruptions", 1, 1], ["Exit", 2, 1]], "nc": 6, "nr": 3}, {"t": "Subscription status model", "out": "One status answers: what is this customer entitled to, and until when?", "ns": [{"i": "sc", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Scheduled: starts on effective date"}, {"i": "tr", "r": 1, "c": 1, "k": "p", "s": "D", "t": "Trial: limited entitlements"}, {"i": "ac", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Active: entitlements enforced"}, {"i": "ch", "r": 0, "c": 4, "k": "p", "s": "S", "t": "Change scheduled: upgrade or downgrade"}, {"i": "gr", "r": 1, "c": 3, "k": "p", "s": "O", "t": "Grace: overdue, service continues"}, {"i": "su", "r": 1, "c": 4, "k": "p", "s": "D", "t": "Suspended: entitlements paused"}, {"i": "cp", "r": 2, "c": 2, "k": "p", "s": "S", "t": "Cancel scheduled: runs to end of term"}, {"i": "ca", "r": 2, "c": 4, "k": "e", "s": "D", "t": "Cancelled: hands over to offboarding"}], "ed": [{"a": "ac", "b": "cp", "m": ["B", "T"], "l": "Cancellation approved", "two": false}, {"a": "tr", "b": "ac", "m": ["R", "L"], "l": "Converted", "two": false}, {"a": "ac", "b": "gr", "m": ["R", "T"], "l": "Overdue or term lapsed", "two": false}, {"a": "su", "b": "ca", "m": ["B", "T"], "l": "Not resolved", "two": false}, {"a": "ac", "b": "ch", "m": ["T", "T"], "l": "Change approved / applied", "two": true}, {"a": "sc", "b": "ac", "m": ["R", "L"], "l": "Effective date", "two": false}, {"a": "cp", "b": "ca", "m": ["R", "L"], "l": "Term ends", "two": false}, {"a": "gr", "b": "cp", "m": ["L", "T"], "l": "Customer leaves", "two": false}, {"a": "gr", "b": "su", "m": ["R", "L"], "l": "Grace ends", "two": false}], "lanes": [["Main path", 0, 1], ["Payment or term issues", 1, 1], ["Exit", 2, 1]], "nc": 5, "nr": 3}, {"t": "Practice (location) status model", "out": "One status answers: may this location handle patient calls and messages?", "ns": [{"i": "rq", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Requested"}, {"i": "rv", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Under review: contract, data, numbers"}, {"i": "se", "r": 0, "c": 2, "k": "p", "s": "S", "t": "Setup: hours, numbers, eCW, staff"}, {"i": "li", "r": 0, "c": 4, "k": "p", "s": "S", "t": "Live"}, {"i": "rj", "r": 1, "c": 1, "k": "e", "s": "S", "t": "Rejected, or separate tenant needed"}, {"i": "pa", "r": 1, "c": 4, "k": "p", "s": "S", "t": "Paused: calls and offers rerouted"}, {"i": "cl", "r": 1, "c": 5, "k": "e", "s": "S", "t": "Closed: history kept, numbers released"}], "ed": [{"a": "rq", "b": "rv", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "li", "b": "cl", "m": ["R", "T"], "l": "Closure approved", "two": false}, {"a": "pa", "b": "cl", "m": ["R", "L"], "l": "Closure approved", "two": false}, {"a": "li", "b": "pa", "m": ["B", "T"], "l": "Pause / resume", "two": true}, {"a": "se", "b": "li", "m": ["R", "L"], "l": "Location checks pass", "two": false}, {"a": "rv", "b": "rj", "m": ["B", "T"], "l": "Outside contract", "two": false}, {"a": "rv", "b": "se", "m": ["R", "L"], "l": "Approved", "two": false}], "lanes": [["Main path", 0, 1], ["Interruptions and exit", 1, 1]], "nc": 6, "nr": 2}, {"t": "Agreement and BAA status model", "out": "One status answers: may patient data be processed under this agreement? A copy signed outside becomes Executed once Legal verifies it.", "ns": [{"i": "dr", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Draft: from an approved template"}, {"i": "rv", "r": 0, "c": 1, "k": "p", "s": "D", "t": "In Review: internal approval"}, {"i": "ap", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Approved to Send: version locked"}, {"i": "se", "r": 0, "c": 3, "k": "p", "s": "D", "t": "Sent, then Partially Signed"}, {"i": "ex", "r": 0, "c": 4, "k": "p", "s": "D", "t": "Executed: in force"}, {"i": "na", "r": 1, "c": 0, "k": "e", "s": "D", "t": "Not Applicable, with reason"}, {"i": "pv", "r": 1, "c": 1, "k": "p", "s": "D", "t": "Pending Verification: signed outside"}, {"i": "rj", "r": 1, "c": 2, "k": "e", "s": "D", "t": "Rejected: outside copy is wrong"}, {"i": "de", "r": 1, "c": 3, "k": "e", "s": "D", "t": "Declined, Voided or Request Expired"}, {"i": "en", "r": 1, "c": 4, "k": "e", "s": "D", "t": "Superseded, Expired or Terminated"}], "ed": [{"a": "dr", "b": "rv", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "rv", "b": "dr", "m": ["T", "T"], "l": "Returned", "two": false, "bk": true}, {"a": "rv", "b": "ap", "m": ["R", "L"], "l": "Approved", "two": false}, {"a": "ap", "b": "se", "m": ["R", "L"], "l": "Sent", "two": false}, {"a": "se", "b": "ex", "m": ["R", "L"], "l": "All signed", "two": false}, {"a": "se", "b": "de", "m": ["B", "T"], "l": "Not signed", "two": false}, {"a": "ex", "b": "en", "m": ["B", "T"], "l": "Replaced or ended", "two": false}, {"a": "dr", "b": "na", "m": ["B", "T"], "l": "Not needed", "two": false}, {"a": "pv", "b": "rj", "m": ["R", "L"], "l": "Check fails", "two": false}], "lanes": [["Signed in DijiAccess", 0, 1], ["Other outcomes", 1, 1]], "nc": 5, "nr": 2}, {"t": "Appointment status model", "out": "Patients are only told \"confirmed\" when the scheduling record confirms it", "ns": [{"i": "rq", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Requested"}, {"i": "pe", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Pending: slot being checked"}, {"i": "co", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Confirmed: record acknowledged"}, {"i": "px", "r": 1, "c": 1, "k": "p", "s": "D", "t": "Pending external entry: staff must key into eCW"}, {"i": "cm", "r": 0, "c": 4, "k": "e", "s": "D", "t": "Completed"}, {"i": "rs", "r": 1, "c": 2, "k": "p", "s": "D", "t": "Rescheduled: new request opened"}, {"i": "ca", "r": 2, "c": 2, "k": "e", "s": "D", "t": "Cancelled"}, {"i": "ns", "r": 1, "c": 3, "k": "e", "s": "D", "t": "No-show"}], "ed": [{"a": "co", "b": "rs", "m": ["B", "T"], "l": "Change agreed", "two": false}, {"a": "co", "b": "ns", "m": ["R", "L"], "l": "Patient absent", "two": false}, {"a": "pe", "b": "co", "m": ["R", "L"], "l": "eCW acknowledges", "two": false}, {"a": "co", "b": "cm", "m": ["T", "T"], "l": "Visit done", "two": false}, {"a": "px", "b": "ca", "m": ["B", "L"], "l": "Slot lost", "two": false}, {"a": "rq", "b": "pe", "m": ["R", "L"], "l": "Slot chosen", "two": false}, {"a": "px", "b": "co", "m": ["R", "L"], "l": "Entry verified in eCW", "two": false}, {"a": "pe", "b": "px", "m": ["B", "T"], "l": "No write access", "two": false}], "lanes": [["Main path", 0, 1], ["Exceptions", 1, 1], ["Cancelled", 2, 1]], "nc": 5, "nr": 3}, {"t": "Invoice status model", "out": "One status answers: is this bill still owed? It is the same for manual and Stripe payments. An overdue invoice becomes Partly paid or Paid when money arrives.", "ns": [{"i": "d", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Draft: being checked"}, {"i": "s", "r": 0, "c": 1, "k": "p", "s": "S", "t": "Sent: due date running"}, {"i": "t", "r": 0, "c": 2, "k": "p", "s": "S", "t": "Partly paid"}, {"i": "p", "r": 0, "c": 3, "k": "e", "s": "S", "t": "Paid: money confirmed"}, {"i": "q", "r": 1, "c": 0, "k": "p", "s": "S", "t": "Disputed: clock paused"}, {"i": "o", "r": 1, "c": 1, "k": "p", "s": "S", "t": "Overdue: grace may start"}, {"i": "w", "r": 1, "c": 2, "k": "e", "s": "S", "t": "Credited or written off"}], "ed": [{"a": "d", "b": "s", "m": ["R", "L"], "l": "Approved", "two": false}, {"a": "s", "b": "t", "m": ["R", "L"], "l": "Part arrives", "two": false}, {"a": "t", "b": "p", "m": ["R", "L"], "l": "Rest arrives", "two": false}, {"a": "s", "b": "p", "m": ["T", "T"], "l": "Paid in full", "two": false}, {"a": "s", "b": "o", "m": ["B", "T"], "l": "Date passed", "two": false}, {"a": "o", "b": "q", "m": ["L", "R"], "l": "Objection", "two": true}, {"a": "o", "b": "w", "m": ["R", "L"], "l": "Corrected", "two": false}], "lanes": [["Main path", 0, 1], ["Problems", 1, 1]], "nc": 4, "nr": 2}, {"t": "Payment status model", "out": "One status answers: has the money really arrived?", "ns": [{"i": "r", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Started: recorded by hand, or sent to Stripe"}, {"i": "p", "r": 0, "c": 1, "k": "p", "s": "S", "t": "Pending: bank not finished"}, {"i": "c", "r": 0, "c": 2, "k": "e", "s": "S", "t": "Confirmed: cleared and checked"}, {"i": "f", "r": 1, "c": 1, "k": "e", "s": "S", "t": "Failed or returned: still owed"}, {"i": "b", "r": 1, "c": 2, "k": "e", "s": "S", "t": "Refunded, bounced or taken back"}], "ed": [{"a": "r", "b": "p", "m": ["R", "L"], "l": "Accepted", "two": false}, {"a": "p", "b": "c", "m": ["R", "L"], "l": "Cleared", "two": false}, {"a": "p", "b": "f", "m": ["B", "T"], "l": "Refused", "two": false}, {"a": "c", "b": "b", "m": ["B", "T"], "l": "Money goes back", "two": false}], "lanes": [["Main path", 0, 1], ["Problems", 1, 1]], "nc": 3, "nr": 2}, {"t": "Missed-call callback status model", "out": "One status answers: has someone dealt with this missed call?", "ns": [{"i": "o", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Open: owner and due time set"}, {"i": "a", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Attempted: text or call made"}, {"i": "r", "r": 0, "c": 3, "k": "e", "s": "D", "t": "Resolved: outcome recorded"}, {"i": "e", "r": 1, "c": 1, "k": "p", "s": "S", "t": "Escalated: overdue or attempts used"}], "ed": [{"a": "o", "b": "a", "m": ["R", "L"], "l": "First attempt", "two": false}, {"a": "a", "b": "r", "m": ["R", "L"], "l": "Reached", "two": false}, {"a": "o", "b": "e", "m": ["B", "L"], "l": "Overdue", "two": false}, {"a": "a", "b": "e", "m": ["B", "T"], "l": "Attempts used up", "two": false}, {"a": "e", "b": "r", "m": ["R", "B"], "l": "Supervisor decides", "two": false}], "lanes": [["Main path", 0, 1], ["Escalation", 1, 1]], "nc": 4, "nr": 2}, {"t": "Waitlist and slot offer status model", "out": "One status answers: is this patient still waiting, and does an offer block the slot?", "ns": [{"i": "a", "r": 0, "c": 0, "k": "e", "s": "S", "t": "Active: waiting with consent"}, {"i": "f", "r": 0, "c": 1, "k": "p", "s": "D", "t": "Offered: one slot, timer running"}, {"i": "k", "r": 0, "c": 2, "k": "p", "s": "S", "t": "Locked: patient said yes, eCW checked"}, {"i": "b", "r": 0, "c": 3, "k": "e", "s": "D", "t": "Booked: leaves the Waitlist"}, {"i": "p", "r": 1, "c": 0, "k": "p", "s": "S", "t": "Paused at the patient’s request"}, {"i": "c", "r": 1, "c": 3, "k": "e", "s": "S", "t": "Closed: no longer wants to wait"}], "ed": [{"a": "a", "b": "f", "m": ["R", "L"], "l": "Match found", "two": false}, {"a": "f", "b": "a", "m": ["T", "T"], "l": "Declined or expired", "two": false, "bk": true}, {"a": "f", "b": "k", "m": ["R", "L"], "l": "Accepted", "two": false}, {"a": "k", "b": "b", "m": ["R", "L"], "l": "eCW confirms", "two": false}, {"a": "a", "b": "p", "m": ["B", "T"], "l": "Pause / resume", "two": true}, {"a": "p", "b": "c", "m": ["R", "L"], "l": "Ends waiting", "two": false}], "lanes": [["Main path", 0, 1], ["Pause and exit", 1, 1]], "nc": 4, "nr": 2}, {"t": "SOP status model", "out": "One status answers: may staff and the AI rely on this procedure?", "ns": [{"i": "d", "r": 0, "c": 0, "k": "e", "s": "D", "t": "Draft"}, {"i": "r", "r": 0, "c": 1, "k": "p", "s": "D", "t": "In Review: named reviewer"}, {"i": "a", "r": 0, "c": 2, "k": "p", "s": "D", "t": "Approved: waiting for start date"}, {"i": "p", "r": 0, "c": 3, "k": "p", "s": "D", "t": "Published: staff and AI use it"}, {"i": "s", "r": 0, "c": 4, "k": "e", "s": "D", "t": "Superseded: history only"}, {"i": "w", "r": 1, "c": 3, "k": "e", "s": "S", "t": "Withdrawn: unsafe, removed at once"}], "ed": [{"a": "d", "b": "r", "m": ["R", "L"], "l": "Submitted", "two": false}, {"a": "r", "b": "d", "m": ["T", "T"], "l": "Changes asked", "two": false, "bk": true}, {"a": "r", "b": "a", "m": ["R", "L"], "l": "Approved", "two": false}, {"a": "a", "b": "p", "m": ["R", "L"], "l": "Start date", "two": false}, {"a": "p", "b": "s", "m": ["R", "L"], "l": "New version", "two": false}, {"a": "p", "b": "w", "m": ["B", "T"], "l": "Unsafe", "two": false}], "lanes": [["Main path", 0, 1], ["Withdrawn", 1, 1]], "nc": 5, "nr": 2}];const JR=[["From website visitor to live customer", "A visitor becomes a lead, an opportunity, a signed customer and then a live practice. Patient calls and texts stay off until the last step.", "L1 L3 L4 L5 L6 L7 L8 A2 A13 A3 A11 A14 B2 A4 E9 A15 A5 A16 A8 A10"], ["A deal that does not close", "The reason is kept, open papers are withdrawn, and there is a date to try again.", "L7 L9 A17 L3"], ["From contract to cash, by hand", "How DIJINATION gets paid today, by bank transfer or check.", "P1 P2 P3 P11"], ["When money is late or wrong", "Correct it, settle it, or limit the service step by step.", "P2 P5 P4 B8 C1 C3"], ["Turn on Stripe later", "Test it, start with one customer, and keep manual payment as the fallback.", "P6 P7 P8 P9 P10 P11"], ["An existing customer grows", "More practices or modules are quoted, papers are checked, then billed.", "B3 A13 A11 D1 P2"], ["Set-up tracks that run side by side", "These start from the onboarding checklist and must all report back before go-live.", "A5 A6 A7 D4 D5 E6 E3 A8"], ["A patient calls and books", "The call is answered, the person is verified, and nothing is called confirmed before eCW has it.", "G0 G1 G2 I10 G3 I1 I2 H2 I9"], ["A call is missed and recovered", "One text, one named owner, one recorded outcome.", "G1 G6 H1 G2 I1 I2"], ["A cancelled slot is filled again", "The slot is offered to one waiting patient at a time.", "I4 I6 I2 H2 I9"], ["A fax becomes finished work", "A person verifies the fax before any team relies on it.", "J6 J8 J7"], ["A call improves quality", "The call is reviewed, the agent can dispute, and coaching closes the gap.", "G4 G11 J4 J5 J9"], ["A knowledge gap becomes a new SOP", "A question without an approved answer leads to a reviewed procedure.", "G3 J2 J1"], ["Late payment to closure", "Each stage can still return to Active until deletion is approved.", "B8 C1 C2 C4 C5 C6 C7 C8"], ["A staff member joins, moves and leaves", "Access always follows the current role and practice.", "E3 E1 G0 E4 E5"], ["Something goes wrong", "Find it, limit it, recover, and prove what happened.", "F12 F7 F13 F6 F8"]];
+const LN={WV:'Website visitor',LD:'Practice contact (buyer)',PT:'Patient',CG:'Proxy or caregiver',SG:'Agreement signatory',BC:'Customer billing contact',SR:'DIJINATION sales',SM:'DIJINATION sales lead',OB:'DIJINATION onboarding manager',FN:'DIJINATION finance',TR:'Stripe',CU:'Customer (tenant owner)',ST:'Staff member',AG:'Agent / front office',FX:'Fax staff',TM:'Assigned team',PV:'Clinician / provider',QA:'QA reviewer',SO:'SOP owner',SU:'Supervisor',TA:'Tenant admin',SA:'DIJINATION Super Admin',CO:'DIJINATION commercial',LP:'Legal / Privacy',SP:'Provider support',SE:'Provider security',VT:'DijiAccess VoIP team',MB:'Mobile app',SY:'DijiAccess system',EC:'eClinicalWorks'};
 const LK=Object.keys(LN);
 function parse(txt){const F=[];let f;for(let s of txt.split('\n')){s=s.trim();if(!s||s[0]=='#')continue;if(s[0]=='@'){const p=s.slice(1).split('|');F.push(f={id:p[0],t:p[1],sow:p[2],fg:p[3],ref:p[4],st:[],nt:{}});continue;}
- const m=s.match(/^([TRNDOWIVXC]):(.*)$/);if(m){f[m[1]]=m[1]=='T'?m[2].split('|'):m[2].split(';').map(x=>x.trim());continue;}const u=s.match(/^\+(\S+) (.*)$/);if(u){f.nt[u[1]]=u[2];continue;}f.st.push(s);}return F;}
+ const m=s.match(/^([TRNDOWIVXCG]):(.*)$/);if(m){f[m[1]]=m[1]=='T'?m[2].split('|'):m[2].split(';').map(x=>x.trim());continue;}const u=s.match(/^\+(\S+) (.*)$/);if(u){f.nt[u[1]]=u[2];continue;}f.st.push(s);}return F;}
 function graph(f){const N={},O=[],X={},S={};for(let s of f.st){const m=s.match(/^(\S+) (\S+) (.*)$/),i=m[1];let r=m[3],tg=null;if(r.endsWith(' |')){S[i]=1;r=r.slice(0,-2);}const q=r.lastIndexOf(' -> ');if(q>0){tg=r.slice(q+4).split(',').map(z=>{const k=z.trim().split(':');return[k[0],k[1]||''];});r=r.slice(0,q);}
  let src='D',x=null,k='p';if(r[0]=='>'){const v=r.match(/^>(\w+) (.*)$/);x=v[1];r=v[2];k='x';}else{if(r[0]=='~'){src='S';r=r.slice(1);}else if(r[0]=='!'){src='O';r=r.slice(1);}if(/\?( \(DEC[-\w, ]+\))?$/.test(r)&&tg&&tg.length>1)k='d';}
  N[i]={i,l:m[2],k,s:src,x,t:r};O.push(i);if(tg)X[i]=tg;}
@@ -2965,7 +3724,7 @@ function layout(f){const{N,O,E}=graph(f);const pos={};O.forEach((i,n)=>pos[i]=n)
 
 const F=parse(document.getElementById('dsl').textContent),by={};F.forEach(f=>by[f.id]=f);
 const DOM=[];document.getElementById('dsl').textContent.split('\n').forEach(l=>{if(l[0]=='#')DOM.push(l.slice(1).split('|'));});
-const DC={A:'#d9ecff',B:'#d8f5dd',C:'#ffdcd6',D:'#d9ecff',E:'#e6dcff',F:'#ffe6cc',G:'#cdf3ef',H:'#cdf3ef',I:'#ffd9f1',J:'#fff0c2'};
+const DC={L:'#ffe9b8',P:'#d5f0c4',A:'#d9ecff',B:'#d8f5dd',C:'#ffdcd6',D:'#d9ecff',E:'#e6dcff',F:'#ffe6cc',G:'#cdf3ef',H:'#cdf3ef',I:'#ffd9f1',J:'#fff0c2'};
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 F.forEach(f=>{const g=graph(f);f.to=[...new Set(g.O.filter(i=>g.N[i].x).map(i=>g.N[i].x))];f.ln=new Set(g.O.map(i=>g.N[i].l));f.n=g.O.filter(i=>!g.N[i].x).length;});F.forEach(f=>f.from=F.filter(h=>h.to.includes(f.id)).map(h=>h.id));
 const cap=s=>s[0].toUpperCase()+s.slice(1),chip=i=>`<a class="chip" href="#${i}">${i} ${esc(by[i].t)}</a>`;
@@ -2979,17 +3738,17 @@ return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${
 const LAY={};function flowSvg(f){const L=LAY[f.id]=LAY[f.id]||layout(f);return svg(L.ns,L.ed,L.lanes.map(l=>[LN[l],...L.rows[l]]),L.nc,L.nr,300,200);}
 const KEY=`<div class="key"><span><i style="background:#c2e5ff;border-color:#3dadff"></i>From your documents</span><span><i style="background:#dcccff;border-color:#874fff"></i>Suggestion to approve</span><span><i style="background:#cdf4d3;border-color:#3e9b4b"></i>Opens another flow</span><span style="color:#b5401f">Red line: goes back to an earlier step</span></div>`;
 const M=document.getElementById('m');let zoom=.7;
-function setz(){const s=M.querySelector('.view svg');if(!s||!by[location.hash.slice(1)])return;const W=+s.dataset.w,H=+s.getAttribute('viewBox').split(' ')[3],v=M.querySelector('.view').clientWidth-2,k=zoom=='fit'?Math.min(1,v/W):zoom;s.setAttribute('width',W*k);s.setAttribute('height',H*k);}
-function mapSvg(){const cw=236,gx=26,ch=50,pos={};let s='',mx=0;const rows=[DOM.slice(0,5),DOM.slice(5)];let y=0;rows.forEach(r=>{let hm=0;r.forEach((d,ci)=>{const x=ci*(cw+gx)+10;const fs=F.filter(f=>f.id[0]==d[0]);s+=`<text x="${x}" y="${y+30}" font-size="15" font-weight="700">${d[0]}</text>`;wrap(d[1],27).forEach((z,i)=>s+=`<text x="${x+18}" y="${y+30+i*18}" font-size="15" font-weight="700">${esc(z)}</text>`);fs.forEach((f,i)=>{pos[f.id]=[x,y+62+i*(ch+9)];});hm=Math.max(hm,62+fs.length*(ch+9));});y+=hm+26;});mx=5*(cw+gx)+10;
+function setz(){const s=M.querySelector('.view svg');if(!s||!by[AL[location.hash.slice(1)]||location.hash.slice(1)])return;const W=+s.dataset.w,H=+s.getAttribute('viewBox').split(' ')[3],v=M.querySelector('.view').clientWidth-2,k=zoom=='fit'?Math.min(1,v/W):zoom;s.setAttribute('width',W*k);s.setAttribute('height',H*k);}
+function mapSvg(){const cw=300,gx=28,ch=50,pos={};let s='',mx=0;const rows=[DOM.slice(0,4),DOM.slice(4,8),DOM.slice(8)];let y=0;rows.forEach(r=>{let hm=0;r.forEach((d,ci)=>{const x=ci*(cw+gx)+10;const fs=F.filter(f=>f.id[0]==d[0]);s+=`<text x="${x}" y="${y+30}" font-size="15" font-weight="700">${d[0]}</text>`;wrap(d[1],36).forEach((z,i)=>s+=`<text x="${x+18}" y="${y+30+i*18}" font-size="15" font-weight="700">${esc(z)}</text>`);fs.forEach((f,i)=>{pos[f.id]=[x,y+62+i*(ch+9)];});hm=Math.max(hm,62+fs.length*(ch+9));});y+=hm+26;});mx=4*(cw+gx)+10;
 let l='';F.forEach(f=>f.to.forEach(t=>{const a=pos[f.id],b=pos[t];const R=b[0]>a[0],x1=R?a[0]+cw:a[0],x2=R?b[0]:b[0]+cw,xx=b[0]==a[0]?a[0]:x2,y1=a[1]+ch/2,y2=b[1]+ch/2;const sx=b[0]==a[0]?a[0]:x1,d=b[0]==a[0]?-22:(xx-sx)/2;l+=`<path class="lk" data-a="${f.id}" data-b="${t}" d="M${sx},${y1}C${sx+d},${y1} ${xx-d*(b[0]==a[0]?-1:1)},${y2} ${xx},${y2}"/>`;}));
-let c='';F.forEach(f=>{const[x,yy]=pos[f.id],q=wrap(f.t,27).slice(0,2);c+=`<g class="fc" tabindex="0" role="link" data-i="${f.id}" aria-label="${f.id} ${esc(f.t)}"><rect x="${x}" y="${yy}" width="${cw}" height="${ch}" rx="6" fill="${DC[f.id[0]]}" stroke="${f.sow=='N'?'#d9502c':f.sow=='P'?'#d99a00':'#7b9a97'}" stroke-width="${f.sow=='Y'?1:2.5}"/><text x="${x+9}" y="${yy+30}" font-size="14" font-weight="700">${f.id}</text>${q.map((z,i)=>`<text x="${x+46}" y="${yy+(q.length>1?21:30)+i*17}" font-size="13.5">${esc(z)}</text>`).join('')}</g>`;});
+let c='';F.forEach(f=>{const[x,yy]=pos[f.id],q=wrap(f.t,36).slice(0,2);c+=`<g class="fc" tabindex="0" role="link" data-i="${f.id}" aria-label="${f.id} ${esc(f.t)}"><rect x="${x}" y="${yy}" width="${cw}" height="${ch}" rx="6" fill="${DC[f.id[0]]}" stroke="${f.sow=='N'?'#d9502c':f.sow=='P'?'#d99a00':'#7b9a97'}" stroke-width="${f.sow=='Y'?1:2.5}"/><text x="${x+9}" y="${yy+30}" font-size="14" font-weight="700">${f.id}</text>${q.map((z,i)=>`<text x="${x+46}" y="${yy+(q.length>1?21:30)+i*17}" font-size="13.5">${esc(z)}</text>`).join('')}</g>`;});
 return`<svg viewBox="-18 0 ${mx+18} ${y}" width="100%" font-family="system-ui,Segoe UI,sans-serif" fill="#14262a" role="group" aria-label="Map of all flows">${s}${l}${c}</svg>`;}
-function lnk(s){return esc(s).replace(/\b([A-J]\d{1,2})\b/g,(m)=>by[m]?`<a href="#${m}">${m}</a>`:m);}
+function lnk(s){return esc(s).replace(/\b([A-LP]\d{1,2})\b/g,(m)=>by[m]?`<a href="#${m}">${m}</a>`:m);}
 const cnt=k=>F.filter(f=>f.sow==k).length;
 function dep(f){const o=[];if(f.ln.has('VT'))o.push('VoIP team');if(f.ln.has('EC')||/eCW/.test(f.t))o.push('eCW access');if(f.ln.has('LP'))o.push('Legal');if(f.ln.has('CO'))o.push('Commercial');return o.join(', ')||'None';}
 const P={map(){M.innerHTML=`<h2 class="t">All ${F.length} flows and how they connect</h2><p>Point at a flow to see its links. Green lines lead out of it, orange lines lead into it. Select a flow to open it.</p><div class="view" style="max-height:none;padding:8px"><div style="min-width:900px">${mapSvg()}</div></div>`;const v=M.querySelector('svg');const hi=i=>{v.querySelectorAll('.lk').forEach(p=>{p.classList.toggle('o',p.dataset.a==i);p.classList.toggle('i',p.dataset.b==i);});v.querySelectorAll('.fc').forEach(g=>{const k=g.dataset.i;g.classList.toggle('dim',!!i&&k!=i&&!by[i].to.includes(k)&&!by[i].from.includes(k));});};v.querySelectorAll('.fc').forEach(g=>{const i=g.dataset.i;g.onmouseenter=g.onfocus=()=>hi(i);g.onmouseleave=g.onblur=()=>hi('');g.onclick=()=>location.hash=i;g.onkeydown=e=>{if(e.key=='Enter')location.hash=i;};});},
 register(){M.innerHTML=`<h2 class="t">Build register: ${F.length} flows</h2><p>Every flow with its steps, screens and links.</p><div class="bar"><button id="csv">Download as CSV</button></div><div class="wrap" style="margin-top:12px;max-height:75vh"><table><thead><tr><th>ID</th><th>Flow</th><th>Steps</th><th>Screens</th><th>Needs others</th><th>Leads to</th><th>BRD handoff</th></tr></thead><tbody></tbody></table></div>`;const d=()=>{const k='';M.querySelector('tbody').innerHTML=F.filter(f=>!k||f.sow==k).map(f=>`<tr><td><b>${f.id}</b></td><td><a href="#${f.id}">${esc(f.t)}</a></td><td class="n">${f.n}</td><td>${f.W.map(esc).join(', ')}</td><td>${dep(f)}</td><td>${f.to.map(i=>`<a href="#${i}">${i}</a>`).join(', ')||'Ends here'}</td><td>${esc(f.fg)}</td></tr>`).join('');};d();document.getElementById('csv').onclick=()=>{const q=s=>'"'+String(s).replace(/"/g,'""')+'"',r=[['ID','Area','Flow','Steps','Screens','Needs others','Leads to','Comes from','BRD handoff','References']].concat(F.map(f=>[f.id,DOM.find(d=>d[0]==f.id[0])[1],f.t,f.n,f.W.join('; '),dep(f),f.to.join(' '),f.from.join(' '),f.fg,f.ref]));const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+r.map(x=>x.map(q).join(',')).join('\r\n')],{type:'text/csv'}));a.download='DijiAccess-flow-register.csv';a.click();};},
-journeys(){M.innerHTML=`<h2 class="t">End-to-end journeys</h2><p>How work travels from one flow to the next. The line under each flow says what it must receive before it can start.</p>`+JR.map(([t,d,ids])=>`<h3>${esc(t)}</h3><p>${esc(d)}</p><ol class="jr">${ids.split(' ').map(i=>`<li><a href="#${i}"><b>${i}</b> ${esc(by[i].t)}</a><span>${esc(by[i].I.join('. '))}.</span></li>`).join('')}</ol>`).join('');},
+...PX,journeys(){M.innerHTML=`<h2 class="t">End-to-end journeys</h2><p>How work travels from one flow to the next. The line under each flow says what it must receive before it can start.</p>`+JR.map(([t,d,ids])=>`<h3>${esc(t)}</h3><p>${esc(d)}</p><ol class="jr">${ids.split(' ').map(i=>`<li><a href="#${i}"><b>${i}</b> ${esc(by[i].t)}</a><span>${esc(by[i].I.join('. '))}.</span></li>`).join('')}</ol>`).join('');},
 statuses(){M.innerHTML=`<h2 class="t">Status models</h2><p>The statuses that screens, database and reports must share.</p>${KEY}`+S5.map(m=>`<h3>${esc(m.t)}</h3><p>${esc(m.out)}</p><div class="view" style="max-height:none">${svg(m.ns,m.ed,m.lanes,m.nc,m.nr,450,190)}</div>`).join('');M.querySelectorAll('.view svg').forEach(s=>{s.setAttribute('width','100%');s.removeAttribute('height');s.style.minWidth='950px';});M.insertAdjacentHTML('beforeend','<h3>Status changes in every flow</h3><div class="wrap"><table class="st"><thead><tr><th>Flow</th><th>Changes</th></tr></thead><tbody>'+F.map(f=>`<tr><td><a href="#${f.id}">${f.id} ${esc(f.t)}</a></td><td>${f.C.map(esc).join('<br>')}</td></tr>`).join('')+'</tbody></table></div>');}};
 function deep(f){const L=LAY[f.id]=LAY[f.id]||layout(f),g=graph(f),nn={};L.ns.forEach(x=>{if(x.n)nn[x.i]=x.n;});
 const go=i=>g.N[i].x?`<a href="#${g.N[i].x}">${g.N[i].x}</a>`:'step '+nn[i],rows=g.O.filter(i=>nn[i]).sort((a,b)=>nn[a]-nn[b]);
@@ -2999,10 +3758,10 @@ return`<h3 id="sb">Step by step</h3><p class="mut">Numbers match the diagram.</p
 <div class="cols two"><div><h3 id="ck">Fields and checks</h3>${ul(f.V)}</div><div><h3>Status changes</h3>${ul(f.C)}</div></div>
 <h3 id="er">When something goes wrong</h3><div class="wrap"><table class="st er"><thead><tr><th>What happens</th><th>What to do</th></tr></thead><tbody>${f.X.map(x=>x.split(' => ')).map(x=>`<tr><td>${esc(x[0])}</td><td>${esc(x[1])}</td></tr>`).join('')}</tbody></table></div>
 <h3 id="ho">Handover to the next flow</h3>${f.to.length?`<div class="wrap"><table class="st ho"><thead><tr><th>Next flow</th><th>What it needs from here or elsewhere</th></tr></thead><tbody>${f.to.map(t=>`<tr><td><a href="#${t}">${t} ${esc(by[t].t)}</a></td><td>${by[t].I.map(esc).join('<br>')}</td></tr>`).join('')}</tbody></table></div>`:'<p>Nothing is handed over. The work ends here.</p>'}<p class="mut">In these details, items with a requirement number come from the documents. The rest are suggestions to approve.</p>`;}
-function flow(f){const ix=F.indexOf(f),ul=a=>'<ul>'+(a||['None']).map(x=>`<li>${esc(cap(x))}</li>`).join('')+'</ul>';M.innerHTML=`<h2 class="t">${f.id} ${esc(f.t)}</h2><p><b>Starts when:</b> ${esc(f.T[0])}.<br><b>Ends when:</b> ${esc(f.T[1])}.</p><div class="chips"><b>Comes from</b>${f.from.map(chip).join('')||'<span>Outside the platform</span>'}</div><div class="chips"><b>Leads to</b>${f.to.map(chip).join('')||'<span>Ends here</span>'}</div><h3>Ready to start when you have</h3>${ul(f.I)}<div class="chips jump"><b>On this page</b>${[['dg','Diagram'],['sb','Step by step'],['ck','Fields and checks'],['er','When something goes wrong'],['ho','Handover']].map(x=>`<button data-j="${x[0]}">${x[1]}</button>`).join('')}</div><h3 id="dg">Diagram</h3>${KEY}<div class="bar"><button data-z="fit">Fit to width</button><button data-z=".7">70%</button><button data-z="1">100%</button><button id="dl">Download as SVG</button>${ix?`<button data-g="${F[ix-1].id}">Previous flow</button>`:''}${F[ix+1]?`<button data-g="${F[ix+1].id}">Next flow</button>`:''}</div><div class="view" tabindex="0" aria-label="Flow diagram">${flowSvg(f)}</div>${deep(f)}<h3>Rules, people and records</h3><div class="cols"><div><h3>Rules to respect</h3>${ul(f.R)}</div><div><h3>Who is told</h3>${ul(f.N)}</div><div><h3>Records kept</h3>${ul(f.D)}</div><div><h3>Screens</h3>${ul(f.W)}</div></div><p class="mut">BRD handoff: ${esc(f.fg)}. References: ${esc(f.ref)}.</p>`;
+function flow(f){const ix=F.indexOf(f),ul=a=>'<ul>'+(a||['None']).map(x=>`<li>${esc(cap(x))}</li>`).join('')+'</ul>';M.innerHTML=`<h2 class="t">${f.id} ${esc(f.t)}</h2>${f.G?`<p class="gt${f.G[0].startsWith('Later')?' lt':''}"><b>When:</b> ${esc(f.G.join('; '))}</p>`:''}<p><b>Starts when:</b> ${esc(f.T[0])}.<br><b>Ends when:</b> ${esc(f.T[1])}.</p><div class="chips"><b>Comes from</b>${f.from.map(chip).join('')||'<span>Outside the platform</span>'}</div><div class="chips"><b>Leads to</b>${f.to.map(chip).join('')||'<span>Ends here</span>'}</div><h3>Ready to start when you have</h3>${ul(f.I)}<div class="chips jump"><b>On this page</b>${[['dg','Diagram'],['sb','Step by step'],['ck','Fields and checks'],['er','When something goes wrong'],['ho','Handover']].map(x=>`<button data-j="${x[0]}">${x[1]}</button>`).join('')}</div><h3 id="dg">Diagram</h3>${KEY}<div class="bar"><button data-z="fit">Fit to width</button><button data-z=".7">70%</button><button data-z="1">100%</button><button id="dl">Download as SVG</button>${ix?`<button data-g="${F[ix-1].id}">Previous flow</button>`:''}${F[ix+1]?`<button data-g="${F[ix+1].id}">Next flow</button>`:''}</div><div class="view" tabindex="0" aria-label="Flow diagram">${flowSvg(f)}</div>${deep(f)}<h3>Rules, people and records</h3><div class="cols"><div><h3>Rules to respect</h3>${ul(f.R)}</div><div><h3>Who is told</h3>${ul(f.N)}</div><div><h3>Records kept</h3>${ul(f.D)}</div><div><h3>Screens</h3>${ul(f.W)}</div></div><p class="mut">BRD handoff: ${esc(f.fg)}. References: ${esc(f.ref)}.</p>`;
 M.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{zoom=b.dataset.z=='fit'?'fit':+b.dataset.z;setz();});M.querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.j).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));M.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>location.hash=b.dataset.g);document.getElementById('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([flowSvg(f)],{type:'image/svg+xml'}));a.download=f.id+' '+f.t.replace(/[^\w ]/g,'')+'.svg';a.click();};setz();}
-const nv=document.getElementById('nv'),PG=[['map','Platform map'],['journeys','End-to-end journeys'],['register','Build register'],['statuses','Status models']];
-function nav(){const q=document.getElementById('q').value.toLowerCase(),h=location.hash.slice(1)||'map';nv.innerHTML=(q?'':PG.map(p=>`<a href="#${p[0]}" class="${h==p[0]?'on':''}">${p[1]}</a>`).join(''))+DOM.map(d=>{const l=F.filter(f=>f.id[0]==d[0]&&(!q||(f.id+' '+f.t+' '+f.W.join(' ')).toLowerCase().includes(q)));return l.length?`<h2>${esc(d[1])}</h2>`+l.map(f=>`<a href="#${f.id}" class="${h==f.id?'on':''}">${f.id} ${esc(f.t)}</a>`).join(''):'';}).join('')||'<p style="margin:0 18px">No flow matches.</p>';}
-function go(){const h=location.hash.slice(1)||'map';nav();(P[h]||(()=>by[h]?flow(by[h]):P.map()))();window.scrollTo(0,0);const o=nv.querySelector('.on');if(o)o.scrollIntoView({block:'nearest'});}
+const nv=document.getElementById('nv'),PG=[['map','Platform map'],['lifecycle','From lead to customer'],['contracts','Contracts and signing'],['payments','Payments: now and later'],['journeys','End-to-end journeys'],['whatif','What if: small scenarios'],['register','Build register'],['statuses','Status models']];
+function nav(){const q=document.getElementById('q').value.toLowerCase(),h=AL[location.hash.slice(1)]||location.hash.slice(1)||'map';nv.innerHTML=(q?'':PG.map(p=>`<a href="#${p[0]}" class="${h==p[0]?'on':''}">${p[1]}</a>`).join(''))+DOM.map(d=>{const l=F.filter(f=>f.id[0]==d[0]&&(!q||(f.id+' '+f.t+' '+f.W.join(' ')).toLowerCase().includes(q)));return l.length?`<h2>${esc(d[1])}</h2>`+l.map(f=>`<a href="#${f.id}" class="${h==f.id?'on':''}">${f.id} ${esc(f.t)}</a>`).join(''):'';}).join('')||'<p style="margin:0 18px">No flow matches.</p>';}
+function go(){const h=AL[location.hash.slice(1)]||location.hash.slice(1)||'map';nav();(P[h]||(()=>by[h]?flow(by[h]):P.map()))();window.scrollTo(0,0);const o=nv.querySelector('.on');if(o)o.scrollIntoView({block:'nearest'});}
 document.getElementById('q').oninput=nav;window.addEventListener('hashchange',go);window.addEventListener('resize',setz);go();
 </script></body></html>
